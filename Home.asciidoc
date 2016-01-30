@@ -19,6 +19,7 @@ My goals since Mar 2015, and going forward:
 Enhancements and bug fixes require a compelling use case, unit tests, review (most pull requests remain open for comments for 3 days or more). Changes that might inconvenience existing users are strongly discouraged.
 
 Thanks,
+
 Sean Leary
 
 
