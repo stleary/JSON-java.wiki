@@ -4,4 +4,4 @@ Support for ordering is one of the most popular requests, along with adding some
 
 **Will ordering ever be allowed in JSONObjects?**
 
-There are not plans currently to support ordering. It is not expected that this will ever change.
+There are no current plans to support ordering. It is not expected that this will ever change.
