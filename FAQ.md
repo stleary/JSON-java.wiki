@@ -14,3 +14,19 @@ There are no current plans to support ordering. It is not expected that this wil
 **Where are the unit tests?**
 
 The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](https://github.com/stleary/JSON-Java-unit-test), along with instructions for combining the tests with this app.
+
+**What is the goal of this project?**
+* Continue in maintenance mode, in terms of stability, availability, and accessibility of the project
+* Make sure it continues to compile against new Java versions
+* Fix reported bugs.
+* Maintain compatibility with RFC 7159 and ECMA-404
+* Avoid any actions that would affect the ability of users to access and use the software
+* Provide some technical documentation and answer questions regarding the project design and use
+* Provide unit tests
+
+**What kind of changes will be accepted for this project?**
+* Bug fixes and incompatibilities with the specs are given high priority. 
+* Build enhancements will not be accepted (although build enhancements to the unit tests are welcome).
+* Style and formatting changes will not be accepted.
+* Adding new functionality will be considered. 
+* Changing the behavior of the lib has a high bar for acceptance. 
