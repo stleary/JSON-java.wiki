@@ -30,3 +30,6 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 * Style and formatting changes will not be accepted.
 * Adding new functionality will be considered. 
 * Changing the behavior of the lib has a high bar for acceptance. 
+
+**Why doesn't this project have a distributable jar file?**
+It should. Will try to come up with some reasonable support soon.
