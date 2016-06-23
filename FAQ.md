@@ -2,6 +2,18 @@
 
 When this app was first written, there was not a single universally agreed upon build tool. This still seems to be the case. Periodically, Maven Repository releases are built and distributed here: [http://mvnrepository.com/artifact/org.json/json](http://mvnrepository.com/artifact/org.json/json)
 
+To build this project you can simply run `javac *.java`. If you want to make your own JAR file for redistribution, you can execute the following commands from the project directory:
+* OSX/Linux
+ * `javac *.java`
+ * `mkdir -p org/json`
+ * `mv *.class org/json`
+ * `jar cf json-java.jar org`
+* Windows
+ * `javac *.java`
+ * `mkdir org\json`
+ * `move *.class org\json`
+ * `jar cf json-java.jar org`
+
 
 **Why isn't ordering allowed in JSONObjects?**
 
@@ -33,4 +45,4 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 
 **Why doesn't this project have a distributable jar file?**
 
-It should. Will try to come up with some reasonable support soon.
+It can be found on maven central. You can download the release version you like from [here](http://repo1.maven.org/maven2/org/json/json/) or [here](https://search.maven.org/#search%7Cga%7C1%7Cg%3Aorg.json%20AND%20a%3Ajson)
