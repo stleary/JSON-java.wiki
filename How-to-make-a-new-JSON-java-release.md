@@ -5,6 +5,7 @@
 * We do not include binary files in the release. 
 * Publish the release.
 * Inform the person responsible for the Maven repository to add a new release.
+* Create a corresponding tag in the JSON-Java-unit-tests project
 
 
 For more information, see [https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
