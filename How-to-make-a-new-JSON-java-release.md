@@ -5,7 +5,7 @@
 * We do not include binary files in the release. 
 * Create a corresponding tag in the JSON-Java-unit-tests project. Give it the same tag version (YYYYMMDD). The title should read, "Unit tests for JSON-Java release yymmdd". The description should reference a link back to the json java release. You can call it checkpointing, or list the changes, as you wish. Clone and build, just in case.
 * Publish the release.
-* Inform the person responsible for the Maven repository to add a new release.
+* Inform the person responsible for the Maven repository to add a new release. Currently that is bgehrels. Create a new issue titled, "Maven release needed for yyyymmdd" and ask for a repo release. Close the issue when the release is complet  ed.
 
 
 For more information, see [https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
