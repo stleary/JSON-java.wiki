@@ -3,7 +3,7 @@
 * Update the README Release history section with the release number and a brief description of the changes included in this release.
 * On GitHub, navigate to Releases > Draft a new release. Enter the release label. Choose the release branch. Usually this will be the master branch. For the title, a very brief description will suffice. In the description, include a table with all of the commits with a line of text for each. 
 * We do not include binary files in the release. 
-* Create a corresponding tag in the JSON-Java-unit-tests project. Give it the same tag version (YYYYMMDD). The title should read, "Unit tests for JSON-Java release yymmdd". Clone and build, just in case.
+* Create a corresponding tag in the JSON-Java-unit-tests project. Give it the same tag version (YYYYMMDD). The title should read, "Unit tests for JSON-Java release yymmdd". The description should reference a link back to the json java release. You can call it checkpointing, or list the changes, as you wish. Clone and build, just in case.
 * Publish the release.
 * Inform the person responsible for the Maven repository to add a new release.
 
