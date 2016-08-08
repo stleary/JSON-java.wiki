@@ -1,3 +1,5 @@
+JSON-Java releases are only for the purpose of checkpointing code changes for the public Maven repository. New releases do require a fixed cadence. As long as the repository is relatively active, about every 4 months seems reasonable. Urgent fixes may require more frequent releases, but minor fixes and new features can take longer. When you decide to release a new version, here are the recommended steps to follow:
+
 * Decide on a commit checkpoint. Usually this will be the latest commit.
 * Decide on a release label. We do not use semantic versioning for several reasons. Historical Maven releases have been by date, and changing the release label format could cause mis-ordering in the Maven repository. The project is in maintenance mode - no design or major API changes are being accepted, so there are no semantics in the release sequence. Instead we use a date format: YYYYMMDD. Usually this will be the day of the release, since you have to make a file change to README to document the release (see next item).
 * Update the README Release history section with the release number and title. 
