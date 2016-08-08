@@ -41,7 +41,7 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 * Build enhancements will not be accepted (although build enhancements to the unit tests are welcome).
 * Style and formatting changes will not be accepted.
 * Adding new functionality will be considered. 
-* Changing the behavior of the lib has a high bar for acceptance. 
+* Changing the existing behavior of the lib has a high bar for acceptance. This means that such changes, with rare exceptions, will almost never be allowed. 
 
 **Why doesn't this project have a distributable jar file?**
 
