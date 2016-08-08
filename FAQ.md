@@ -25,7 +25,7 @@ There are no current plans to support ordering. It is not expected that this wil
 
 **Where are the unit tests?**
 
-The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](https://github.com/stleary/JSON-Java-unit-test), along with instructions for combining the tests with this app.
+The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](https://github.com/stleary/JSON-Java-unit-test), along with instructions for combining the tests with this app. They are not included in the project for the sake of developers who just want the library code and nothing more. It is not expected that this will ever change. Instructions to quickly and easily clone the 2 projects and execute the test are included in the unit test project. 
 
 **What is the goal of this project?**
 * Continue in maintenance mode, in terms of stability, availability, and accessibility of the project
