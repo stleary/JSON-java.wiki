@@ -48,6 +48,7 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 It can be found on maven central. You can download the release version you like from [here](http://repo1.maven.org/maven2/org/json/json/) or [here](https://search.maven.org/#search%7Cga%7C1%7Cg%3Aorg.json%20AND%20a%3Ajson)
 
 **My change fixes a bug. Why won't you accept it?**
+
 The most common reason for not accepting a valid bug fix is when it will result in a change 
 to the API or behavior of the code. We want to fix as many bugs as possible, but we also 
 don't want existing users' code to break just because they upgraded to a newer version of 
