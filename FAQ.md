@@ -55,3 +55,9 @@ don't want existing users' code to break just because they upgraded to a newer v
 the library. Whenever you change the API or change existing behavior, expect a much higher
 bar for acceptance. You will need to identify what has changed, and justify why changing
 the code is better than leaving the bug in place.
+
+**I want to add an external lib to the project**
+
+One of the strengths of this library is that it has no external dependencies, making it easy
+to include in a project, or on a limited resource platform. There are no plans now, and none
+are expected in the future, to introduce 3rd party libraries.
