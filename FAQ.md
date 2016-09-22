@@ -41,7 +41,7 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 * Build enhancements will not be accepted (although build enhancements to the unit tests are welcome).
 * Style and formatting changes will not be accepted.
 * Adding new functionality will be considered. 
-* Changing the existing behavior of the lib has a high bar for acceptance. This means that such changes, with rare exceptions, will almost never be allowed. 
+* Changes to existing behavior will only be accepted in the case of bugs where the existing behavior is clearly worse than the fix. 
 
 **Why doesn't this project have a distributable jar file?**
 
@@ -52,8 +52,8 @@ It can be found on maven central. You can download the release version you like 
 The most common reason for not accepting a valid bug fix is when it will result in a change 
 to the API or behavior of the code. We want to fix as many bugs as possible, but we also 
 don't want existing users' code to break just because they upgraded to a newer version of 
-the library. **Changes to existing behavior will only be accepted in the case of bugs 
-where the existing behavior is clearly worse than the fix.**
+the library. Changes to existing behavior will only be accepted in the case of bugs 
+where the existing behavior is clearly worse than the fix.
 
 **I want to add an external lib to the project**
 
