@@ -10,6 +10,8 @@
 
 **Does it break the unit tests?**
 
+**Was any code refactored in this commit?**
+
 **Review status**
 
 
