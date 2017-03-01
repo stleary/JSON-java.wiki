@@ -66,6 +66,7 @@ to include in a project, or on a limited resource platform. There are no plans n
 are expected in the future, to introduce 3rd party libraries.
 
 **What version of Java does this project require?**
+
 At the present time Java 6 is required, in order to support Android devices. This is not a project 
 requirement but we are going to try to support Android for as long as practical. That means
 we cannot accept pull requests that require Java 7 or greater.
