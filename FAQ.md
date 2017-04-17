@@ -70,3 +70,7 @@ are expected in the future, to introduce 3rd party libraries.
 At the present time Java 6 is required, in order to support Android devices. This is not a project 
 requirement but we are going to try to support Android for as long as practical. That means
 we cannot accept pull requests that require Java 7 or greater.
+
+**Can you change the license to remove the "The Software shall be used for Good, not Evil." line?**
+
+The library author specified this license, and is the only person authorized to change it.
