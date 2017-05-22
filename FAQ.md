@@ -1,3 +1,7 @@
+**Who is allowed to submit pull requests for this project?**
+
+Any can submit pull requests. Please read the rest of this FAQ page for guidelines about what kinds of changes are being accepted.
+
 **Why isn't support included for Maven, Gradle, or any other tools?**
 
 When this app was first written, there was not a single universally agreed upon build tool. This still seems to be the case. Periodically, Maven Repository releases are built and distributed here: [http://mvnrepository.com/artifact/org.json/json](http://mvnrepository.com/artifact/org.json/json)
