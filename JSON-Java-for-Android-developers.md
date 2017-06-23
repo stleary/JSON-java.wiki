@@ -4,7 +4,7 @@ The JSON Specification ([RFC 7159](https://tools.ietf.org/html/rfc7159)) was ori
 
 In March 2010, Android implemented a "cleanroom" implementation of this projects API. This means that as of March 2010, this project and Android had the same classes and the same public method definitions. However, this GitHub project does not necessarily match the original implementation as done by the Android team (`JSONTokener.end()` is an example of an API method in this repository that is not in Android).
 
-Since March 2010, Android has maintained nearly the same API, only adding the JSONObject.wrap method. However, the API for this project has been extended to include many new features including support for BigDecimal, BigInteger, Enums, etc.
+Since March 2010, Android has kept nearly the same API, only adding the `JSONObject.wrap` method. However, the API for this project has been extended to include many new features including support for BigDecimal, BigInteger, Enums, etc.
 
 As both APIs use the org.json namespace, these API differences sometimes make it hard to reuse code between the two projects and today there are known incompatibilities between them.
 
