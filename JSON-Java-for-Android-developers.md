@@ -1,4 +1,4 @@
-**History of JSON-Java and Android**
+## History of JSON-Java and Android
 
 The JSON Specification ([RFC 7159](https://tools.ietf.org/html/rfc7159)) was originally made in 2004 and the source code for this project was maintained on the http://json.org/ website until December 2010 when Douglass Crockford uploaded it to this repository.
 
@@ -8,14 +8,22 @@ Since March 2010, Android has maintained nearly the same API, only adding the JS
 
 As both APIs use the org.json namespace, these API differences sometimes make it hard to reuse code between the two projects and today there are known incompatibilities between them.
 
-**JSON-Java Compatibility:**
+## JSON-Java Compatibility:
 
 At the present time, JSON-Java maintains a level of Java JDK compatibility that allows it to be used by Android developers. This is not a project commitment, but it will be maintained for as long as possible.
 
-***Classes that can NOT be used with Android***
+### Classes that can NOT be used with Android
 * JSONString: Android does not have support for this interface. If your classes implement this interface and are used on Android, the JSONObject and JSONArray classes will not output your implementation of `toJSONString()`
 
-**Naming conflict with JSON-Java:**
+### Naming conflict with JSON-Java:
+
+Android has the following classes defined:
+* JSON.java: unique to Android no conflict
+* JSONArray.java: conflict
+* JSONException.java: conflict
+* JSONObject.java: conflict
+* JSONStringer.java: conflict
+* JSONTokener.java: conflict
 
 The Android SDK already includes a subset of JSON-Java functionality. The Android package name is org.json, which conflicts with this project. Even if Android works with us to fix this problem, there is still the problem of this code being included in existing Android releases.  So, here are some workarounds:
 * If all you want is basic, no-frills functionality, with no recent bug fixes, then just use the built in Android package.
