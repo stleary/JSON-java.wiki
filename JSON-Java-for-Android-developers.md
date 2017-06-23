@@ -2,7 +2,7 @@
 
 The JSON Specification ([RFC 7159](https://tools.ietf.org/html/rfc7159)) was originally made in 2004 and the source code for this project was maintained on the http://json.org/ website until December 2010 when Douglas Crockford uploaded it to this repository.
 
-In March 2010, Android implemented a "cleanroom" implementation of this projects API. This means that as of March 2010, this project and Android had the same classes and the same public method definitions. However, this GitHub project does not nexcessarily match the originial implementation as done by the Android team (`JSONTokener.end()` is an example of an API method in this repository that is not in Android).
+In March 2010, Android implemented a "cleanroom" implementation of this projects API. This means that as of March 2010, this project and Android had the same classes and the same public method definitions. However, this GitHub project does not necessarily match the original implementation as done by the Android team (`JSONTokener.end()` is an example of an API method in this repository that is not in Android).
 
 Since March 2010, Android has maintained nearly the same API, only adding the JSONObject.wrap method. However, the API for this project has been extended to include many new features including support for BigDecimal, BigInteger, Enums, etc.
 
