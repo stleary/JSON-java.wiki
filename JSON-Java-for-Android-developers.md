@@ -1,6 +1,6 @@
 ## History of JSON-Java and Android
 
-The JSON Specification ([RFC 7159](https://tools.ietf.org/html/rfc7159)) was originally made in 2004 and the source code for this project was maintained on the http://json.org/ website until December 2010 when Douglas Crockford uploaded it to this repository.
+The JSON Specification was originally made in 2001 on the http://json.org/ website and was subsequently codified in [RFC 4627](https://tools.ietf.org/html/rfc4627) (later updated in [RFC 7159](https://tools.ietf.org/html/rfc7159)) and the source code for this project was maintained on the http://json.org/ website until December 2010 when Douglas Crockford uploaded it to this repository.
 
 In March 2010, Android implemented a "cleanroom" implementation of this project's API. This means that as of March 2010, this project and Android had the same classes and the same public method definitions. However, this GitHub project does not necessarily match the original implementation as done by the Android team (`JSONTokener.end()` is an example of an API method in this repository that is not in Android).
 
