@@ -77,10 +77,11 @@ we cannot accept pull requests that require Java 7 or greater.
 
 You can see the following PR requests for more information on why we are using Java6 support:
 * https://github.com/stleary/JSON-java/issues/156 (Android API < 19 requires Java6)
+    * As of 2017-07-06, API<19 took up about 9% of Android market share
 * https://github.com/stleary/JSON-java/pull/181 (JSON-Retrotranslated project for old STBs)
 * https://github.com/stleary/JSON-java/pull/195 (VPS hosting only has older Java releases available)
 * https://github.com/stleary/JSON-java/issues/197 (IBM WebSphere Application Server [WAS] versions 8.0 and 8.5)
-
+    * As of 2017-07-11, Webshere 8.5 is the latest main version available and ships with Java6. However, it can be configured with patches from IBM to run on java 7 or java 8: https://www.ibm.com/developerworks/community/blogs/aimsupport/entry/installing_optional_java_7_x_on_websphere_application_server_8_5_0_0?lang=en
 
 **Can you change the license to remove the "The Software shall be used for Good, not Evil." line?**
 
