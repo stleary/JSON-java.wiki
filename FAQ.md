@@ -75,6 +75,13 @@ At the present time Java 6 is required, in order to support Android devices. Thi
 requirement but we are going to try to support Android for as long as practical. That means
 we cannot accept pull requests that require Java 7 or greater.
 
+You can see the following PR requests for more information on why we are using Java6 support:
+* https://github.com/stleary/JSON-java/issues/156 (Android API < 19 requires Java6)
+* https://github.com/stleary/JSON-java/pull/181 (JSON-Retrotranslated project for old STBs)
+* https://github.com/stleary/JSON-java/pull/195 (VPS hosting only has older Java releases available)
+* https://github.com/stleary/JSON-java/issues/197 (IBM WebSphere Application Server [WAS] versions 8.0 and 8.5)
+
+
 **Can you change the license to remove the "The Software shall be used for Good, not Evil." line?**
 
 The library author specified this license, and is the only person authorized to change it.
