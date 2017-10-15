@@ -9,5 +9,6 @@ JSON-Java releases are only for the purpose of checkpointing code changes for th
 * Publish the release.
 * Inform the person responsible for the Maven repository to add a new release. Currently that is bgehrels. Create a new issue titled, "Maven release needed for yyyymmdd" and ask for a repo release. Close the issue when the release is complet  ed.
 
+@BGehrels is responsible for creating new Maven repository releases.
 
 For more information, see [https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
