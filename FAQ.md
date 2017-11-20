@@ -69,6 +69,11 @@ One of the strengths of this library is that it has no external dependencies, ma
 to include in a project, or on a limited resource platform. There are no plans now, and none
 are expected in the future, to introduce 3rd party libraries.
 
+**Can you help me debug my code?**
+
+Simple and straightforward problems may be addressed at the discretion of the project participants, 
+but in most cases it is recommended to post to StackOverflow.com or a similar forum. 
+
 **What version of Java does this project require?**
 
 At the present time Java 6 is required, in order to support Android devices. This is not a project 
