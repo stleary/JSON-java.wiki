@@ -2,7 +2,7 @@
 
 [Who is allowed to submit pull requests for this project?](#who-is-allowed-to-submit-pull-requests-for-this-project)
 
-[How do you decide which pull requests to accept?](#how-do-you-decide-which-pull-requests-to-accept?)
+[How do you decide which pull requests to accept?](#how-do-you-decide-which-pull-requests-to-accept)
 
 [Why isn't support included for Maven, Gradle, or any other tools?](#why-isnt-support-included-for-maven-gradle-or-any-other-tools)
 
