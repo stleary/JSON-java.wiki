@@ -34,6 +34,14 @@
 
 Any can submit pull requests. Please read the rest of this FAQ page for guidelines about what kinds of changes are being accepted.
 
+## How do you decide which pull requests to accept?
+
+* Does it call out a bug that needs to be fixed? If so, it goes to the top of the list.
+* Does it fix a major user inconvenience? These are given high priority as well.
+* Does it align with the specs? If not, it will probably not be accepted. It turns out there are gray areas in the specs. If this is in a gray area, it will likely be given the benefit of the doubt.
+* Does it change the behavior of the lib? If so, it will not be accepted, unless it fixes an egregious bug. This is happening less frequently now.
+* Has Douglas Crockford already spoken on this issue? If so, we follow his guidance. No exceptions.
+
 ## Why isn't support included for Maven, Gradle, or any other tools?
 
 When this app was first written, there was not a single universally agreed upon build tool. This still seems to be the case. Periodically, Maven Repository releases are built and distributed here: [http://mvnrepository.com/artifact/org.json/json](http://mvnrepository.com/artifact/org.json/json)
