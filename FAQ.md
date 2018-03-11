@@ -168,12 +168,12 @@ If you are considering changing the API, the best place to start is to look at w
 
 Release | Pull Request | File | Method | Description 
 ---|---|---|---|---
-Not released yet|https://github.com/stleary/JSON-java/issues/400| XML.java | public static JSONObject toJSONObject(Reader reader) | New
+Not released yet|400| XML.java | public static JSONObject toJSONObject(Reader reader) | New
 .||| public static JSONObject toJSONObject(Reader reader, boolean keepStrings)| New
 .||XMLTokener.java | public XMLTokener(Reader r)| New
 20180130||||
-20181018|https://github.com/stleary/JSON-java/issues/362|XMLTokener.java |static String unescapeEntity(String e)|New
-.|https://github.com/stleary/JSON-java/issues/337|JSONArray.java|	public float getFloat(int index) throws JSONException|New
+20181018|362|XMLTokener.java |static String unescapeEntity(String e)|New
+.|337|JSONArray.java|	public float getFloat(int index) throws JSONException|New
 .|||public Number getNumber(int index) throws JSONException|New
 .|||public float optFloat(int index)|New
 .|||public float optFloat(int index, float defaultValue)|New
@@ -188,19 +188,19 @@ Not released yet|https://github.com/stleary/JSON-java/issues/400| XML.java | pub
 .|||public float optFloat(String key, float defaultValue)|New
 .|||public Number optNumber(String key)|New
 .|||public Number optNumber(String key, Number defaultValue)|New
-.|https://github.com/stleary/JSON-java/issues/336|JSONObject.java (Null)|public int hashCode()|New
+.|336|JSONObject.java (Null)|public int hashCode()|New
 .||JSONObject.java|public JSONObject put(String key, float value)|New
 .|||public JSONPointer(final String pointer)|Add final to String
 .||JSONStringer.java|public String toString()|Add @Override annotation to method
 .||XML.java|public static String toString(final Object object, final String tagName)|Add final to Object, String
-20170516|https://github.com/stleary/JSON-java/issues/324|JSONArray.java|public Object query(JSONPointer jsonPointer)|New
+20170516|324|JSONArray.java|public Object query(JSONPointer jsonPointer)|New
 .|||public Object optQuery(JSONPointer jsonPointer)|New
 .||JSONObject.java|public Object query(JSONPointer jsonPointer)|New
 .|||public Object optQuery(JSONPointer jsonPointer)|New
 .|https://github.com/stleary/JSON-java/issues/288|XML.java|public static String unescape(String string)|New
 .|||public static Object stringToValue(String string)|Remove @Deprecated annotation
-20160810|https://github.com/stleary/JSON-java/issues/261|JSONArray.java|public String toString()|Remove @Override annotation
-20160807|https://github.com/stleary/JSON-java/issues/253|JSONML.java|public static JSONArray toJSONArray(String string, boolean keepStrings) throws JSONException|New
+20160810|261|JSONArray.java|public String toString()|Remove @Override annotation
+20160807|253|JSONML.java|public static JSONArray toJSONArray(String string, boolean keepStrings) throws JSONException|New
 .|||public static JSONArray toJSONArray(XMLTokener x, boolean keepStrings) throws JSONException|New
 .|||public static JSONObject toJSONObject(String string, boolean keepStrings) throws JSONException|New
 .|||public static JSONObject toJSONObject(XMLTokener x, boolean keepStrings)|New
@@ -208,25 +208,25 @@ Not released yet|https://github.com/stleary/JSON-java/issues/400| XML.java | pub
 .|||public String toString()|Add @Override annotation
 .||XML.java|public static Object stringToValue(String string)|Add @Deprecated annotation
 .|||public static JSONObject toJSONObject(String string, boolean keepStrings) throws JSONException|New
-.|https://github.com/stleary/JSON-java/issues/249|JSONArray.java|public String toString()|Add @Override annotation
+.|249|JSONArray.java|public String toString()|Add @Override annotation
 .||JSONObject.java (Null)|public String toString()|Add @Override annotation
 .||JSONObject.java|public String toString()|Add @Override annotation
-.|https://github.com/stleary/JSON-java/issues/236|JSONTokener.java|public JSONException syntaxError(String message, Throwable causedBy)|New
-.|https://github.com/stleary/JSON-java/issues/233|JSONArray.java|public Object optQuery(String jsonPointer)|New
+.|236|JSONTokener.java|public JSONException syntaxError(String message, Throwable causedBy)|New
+.|233|JSONArray.java|public Object optQuery(String jsonPointer)|New
 .||JSONObject|public Object optQuery(String jsonPointer)|New
-.|https://github.com/stleary/JSON-java/issues/222|JSONArray.java|public Object query(String jsonPointer)|New
+.|222|JSONArray.java|public Object query(String jsonPointer)|New
 .||JSONObject.java|public Object query(String jsonPointer)|New
 .||JSONPointer.java|public class JSONPointer|New class
 .||JSONPointerException.java|public class JSONPointerException|New class
 .|https://github.com/stleary/JSON-java/issues/203|JSONArray.java|public List<Object> toList()|New
 .||JSONObject.java|public Map<String, Object> toMap()|New
-20160212|https://github.com/stleary/JSON-java/issues/185|JSONArray.java|public Writer write(Writer writer, int indentFactor, int indent)|Change to public
+20160212|185|JSONArray.java|public Writer write(Writer writer, int indentFactor, int indent)|Change to public
 .||JSONObject.java|public Writer write(Writer writer, int indentFactor, int indent)|Change to public
-20151123|https://github.com/stleary/JSON-java/issues/159|JSONException.java|public JSONException(final String message)|Final String
+20151123|159|JSONException.java|public JSONException(final String message)|Final String
 .|||public JSONException(final String message, final Throwable cause)|New
 .|||public JSONException(final Throwable cause)|Change to final
 .|||public Throwable getCause()|**REMOVED**
-.|https://github.com/stleary/JSON-java/issues/153|JSONArray.java|public JSONArray(Collection<?> collection) // change from <Object> to <?>
+.|153|JSONArray.java|public JSONArray(Collection<?> collection) // change from <Object> to <?>
 .|||public JSONArray put(Collection<?> value)|From <Object> to <?>
 .|||public JSONArray put(Map<?, ?> value)|From <Object,Object> to <?,?>
 .|||public JSONArray put(int index, Collection<?> value) throws JSONException|From <Object> to <?>
@@ -234,13 +234,13 @@ Not released yet|https://github.com/stleary/JSON-java/issues/400| XML.java | pub
 .||JSONObject.java|public JSONObject(Map<?, ?> map)|From <Object,Object> to <?,?>
 .|||public JSONObject put(String key, Collection<?> value) throws JSONException|From <Object> to <?>
 .|||public JSONObject put(String key, Map<?, ?> value) throws JSONException|From <Object,Object> to <?,?>
-20150729|https://github.com/stleary/JSON-java/issues/140|JSONArray.java|public <E extends Enum<E>> E getEnum(Class<E> clazz, int index) throws JSONException|New
+20150729|140|JSONArray.java|public <E extends Enum<E>> E getEnum(Class<E> clazz, int index) throws JSONException|New
 .|||public <E extends Enum<E>> E optEnum(Class<E> clazz, int index)|New
 .|||public <E extends Enum<E>> E optEnum(Class<E> clazz, int index, E defaultValue)|New
 .||JSONObject|public <E extends Enum<E>> E getEnum(Class<E> clazz, String key) throws JSONException|New
 .|||public <E extends Enum<E>> E optEnum(Class<E> clazz, String key)|New
 .|||public <E extends Enum<E>> E optEnum(Class<E> clazz, String key, E defaultValue)|New
-.|https://github.com/stleary/JSON-java/issues/135|JSONArray.java|public BigDecimal getBigDecimal (int index) throws JSONException|New
+.|135|JSONArray.java|public BigDecimal getBigDecimal (int index) throws JSONException|New
 .|||public BigInteger getBigInteger (int index) throws JSONException|New
 .|||public BigInteger optBigInteger(int index, BigInteger defaultValue)|New
 .|||public BigDecimal optBigDecimal(int index, BigDecimal defaultValue)|New
@@ -248,5 +248,5 @@ Not released yet|https://github.com/stleary/JSON-java/issues/400| XML.java | pub
 .|||public BigDecimal getBigDecimal(String key) throws JSONException|New
 .|||public BigInteger optBigInteger(String key, BigInteger defaultValue)|New
 .|||public BigDecimal optBigDecimal(String key, BigDecimal defaultValue)|New
-.|https://github.com/stleary/JSON-java/issues/132|JSONArray.java|public class JSONArray implements Iterable<Object>|Made iterable
+.|132|JSONArray.java|public class JSONArray implements Iterable<Object>|Made iterable
 .|||public Iterator<Object> iterator()|New
