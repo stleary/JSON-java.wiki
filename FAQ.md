@@ -4,8 +4,6 @@
 
 [How do you decide which pull requests to accept?](#how-do-you-decide-which-pull-requests-to-accept)
 
-[What API changes are accepted?](#what-api-changes-are-accepted)
-
 [Why isn't support included for Maven, Gradle, or any other tools?](#why-isnt-support-included-for-maven-gradle-or-any-other-tools)
 
 [Why isn't ordering allowed in JSONObjects?](#why-isnt-ordering-allowed-in-jsonobjects)
@@ -32,6 +30,9 @@
 
 [Can you change the license to remove the "The Software shall be used for Good, not Evil." line?](#can-you-change-the-license-to-remove-the-the-software-shall-be-used-for-good-not-evil-line)
 
+[What API changes are accepted?](#what-api-changes-are-accepted)
+
+
 ***
 
 ## Who is allowed to submit pull requests for this project?
@@ -45,23 +46,6 @@ Any can submit pull requests. Please read the rest of this FAQ page for guidelin
 * Does it align with the specs? If not, it will probably not be accepted. It turns out there are gray areas in the specs. If this is in a gray area, it will likely be given the benefit of the doubt.
 * Does it change the behavior of the lib? If so, it will not be accepted, unless it fixes an egregious bug. This is happening less frequently now.
 * Has Douglas Crockford already spoken on this issue? If so, we follow his guidance. No exceptions.
-
-## what-api-changes-are-accepted
-
-In general we try to maintain 100% backwards compatibility. Since the project reached maturity, only one public API method has been removed, and that was probably an oversight. Occasionally an argument can be made for adding a new API, or making minimal changes to an existing one. Here is the history of those changes:
-
-Release | Pull Request | File | Method | Description 
----|---|---|---|---
-Not released yet|400| XML.java | public static JSONObject toJSONObject(Reader reader) | New
-Not released yet||  | public static JSONObject toJSONObject(Reader reader, boolean keepStrings)| New
-Not released yet|| XMLTokener.java | public XMLTokener(Reader r)| New
-20180130||||
-20181018|362|XMLTokener.java |static String unescapeEntity(String e)|New
-
-(More to come)
-
-
-
 
 
 ## Why isn't support included for Maven, Gradle, or any other tools?
@@ -153,3 +137,116 @@ You can see the following PR requests for more information on why we are using J
 ## Can you change the license to remove the "The Software shall be used for Good, not Evil." line?
 
 The library author specified this license, and is the only person authorized to change it.
+
+## what-api-changes-are-accepted
+
+If you are considering changing the API, the best place to start is to look at what changes have been accepted in the past. As a rule, we maintain 100% backwards compatibility. Since the project reached maturity, only one public API method has been removed, and that was probably an oversight. Occasionally an argument can be made for adding a new API, or adding capabilities to an existing API. 
+
+**Support for the following types has been added:**
+* BigNumber
+* BigDecimal
+* Enum
+* Float
+* Number
+
+**Parsed data access has been facilitated with these changes:**
+* JSONPointer
+* JSONObject toMap()
+* JSONArray toList()
+
+**User control of parsing has been enhanced:**
+* JSONML, XML keepStrings parameter
+* JSONObject, JSONArray reader parameter
+
+**User control of output has been improved:**
+* JSONArray, JSONObject write() methods
+* XML unescape()
+* XMLToken unescapeEntity()
+
+
+**Here is the complete history of JSON-Java API changes since 2015:**
+
+Release | Pull Request | File | Method | Description 
+---|---|---|---|---
+Not released yet|https://github.com/stleary/JSON-java/issues/400| XML.java | public static JSONObject toJSONObject(Reader reader) | New
+.||| public static JSONObject toJSONObject(Reader reader, boolean keepStrings)| New
+.||XMLTokener.java | public XMLTokener(Reader r)| New
+20180130||||
+20181018|https://github.com/stleary/JSON-java/issues/362|XMLTokener.java |static String unescapeEntity(String e)|New
+.|https://github.com/stleary/JSON-java/issues/337|JSONArray.java|	public float getFloat(int index) throws JSONException|New
+.|||public Number getNumber(int index) throws JSONException|New
+.|||public float optFloat(int index)|New
+.|||public float optFloat(int index, float defaultValue)|New
+.|||public Number optNumber(int index)|New
+.|||public Number optNumber(int index, Number defaultValue)|New
+.||JSONObject|public float getFloat(String key)|New
+.|||public Number getNumber(String key)|New
+.|||public BigDecimal optBigDecimal(String key, BigDecimal defaultValue)|New
+.|||public double optDouble(String key)|New
+.|||public double optDouble(String key, double defaultValue)|New
+.|||public float optFloat(String key)|New
+.|||public float optFloat(String key, float defaultValue)|New
+.|||public Number optNumber(String key)|New
+.|||public Number optNumber(String key, Number defaultValue)|New
+.|https://github.com/stleary/JSON-java/issues/336|JSONObject.java (Null)|public int hashCode()|New
+.||JSONObject.java|public JSONObject put(String key, float value)|New
+.|||public JSONPointer(final String pointer)|Add final to String
+.||JSONStringer.java|public String toString()|Add @Override annotation to method
+.||XML.java|public static String toString(final Object object, final String tagName)|Add final to Object, String
+20170516|https://github.com/stleary/JSON-java/issues/324|JSONArray.java|public Object query(JSONPointer jsonPointer)|New
+.|||public Object optQuery(JSONPointer jsonPointer)|New
+.||JSONObject.java|public Object query(JSONPointer jsonPointer)|New
+.|||public Object optQuery(JSONPointer jsonPointer)|New
+.|https://github.com/stleary/JSON-java/issues/288|XML.java|public static String unescape(String string)|New
+.|||public static Object stringToValue(String string)|Remove @Deprecated annotation
+20160810|https://github.com/stleary/JSON-java/issues/261|JSONArray.java|public String toString()|Remove @Override annotation
+20160807|https://github.com/stleary/JSON-java/issues/253|JSONML.java|public static JSONArray toJSONArray(String string, boolean keepStrings) throws JSONException|New
+.|||public static JSONArray toJSONArray(XMLTokener x, boolean keepStrings) throws JSONException|New
+.|||public static JSONObject toJSONObject(String string, boolean keepStrings) throws JSONException|New
+.|||public static JSONObject toJSONObject(XMLTokener x, boolean keepStrings)|New
+.||JSONTokener.java|public JSONTokener(InputStream inputStream)|Remove throws JSONException
+.|||public String toString()|Add @Override annotation
+.||XML.java|public static Object stringToValue(String string)|Add @Deprecated annotation
+.|||public static JSONObject toJSONObject(String string, boolean keepStrings) throws JSONException|New
+.|https://github.com/stleary/JSON-java/issues/249|JSONArray.java|public String toString()|Add @Override annotation
+.||JSONObject.java (Null)|public String toString()|Add @Override annotation
+.||JSONObject.java|public String toString()|Add @Override annotation
+.|https://github.com/stleary/JSON-java/issues/236|JSONTokener.java|public JSONException syntaxError(String message, Throwable causedBy)|New
+.|https://github.com/stleary/JSON-java/issues/233|JSONArray.java|public Object optQuery(String jsonPointer)|New
+.||JSONObject|public Object optQuery(String jsonPointer)|New
+.|https://github.com/stleary/JSON-java/issues/222|JSONArray.java|public Object query(String jsonPointer)|New
+.||JSONObject.java|public Object query(String jsonPointer)|New
+.||JSONPointer.java|public class JSONPointer|New class
+.||JSONPointerException.java|public class JSONPointerException|New class
+.|https://github.com/stleary/JSON-java/issues/203|JSONArray.java|public List<Object> toList()|New
+.||JSONObject.java|public Map<String, Object> toMap()|New
+20160212|https://github.com/stleary/JSON-java/issues/185|JSONArray.java|public Writer write(Writer writer, int indentFactor, int indent)|Change to public
+.||JSONObject.java|public Writer write(Writer writer, int indentFactor, int indent)|Change to public
+20151123|https://github.com/stleary/JSON-java/issues/159|JSONException.java|public JSONException(final String message)|Final String
+.|||public JSONException(final String message, final Throwable cause)|New
+.|||public JSONException(final Throwable cause)|Change to final
+.|||public Throwable getCause()|**REMOVED**
+.|https://github.com/stleary/JSON-java/issues/153|JSONArray.java|public JSONArray(Collection<?> collection) // change from <Object> to <?>
+.|||public JSONArray put(Collection<?> value)|From <Object> to <?>
+.|||public JSONArray put(Map<?, ?> value)|From <Object,Object> to <?,?>
+.|||public JSONArray put(int index, Collection<?> value) throws JSONException|From <Object> to <?>
+.|||public JSONArray put(int index, Map<?, ?> value) throws JSONException|From <Object,Object> to <?,?>
+.||JSONObject.java|public JSONObject(Map<?, ?> map)|From <Object,Object> to <?,?>
+.|||public JSONObject put(String key, Collection<?> value) throws JSONException|From <Object> to <?>
+.|||public JSONObject put(String key, Map<?, ?> value) throws JSONException|From <Object,Object> to <?,?>
+20150729|https://github.com/stleary/JSON-java/issues/140|JSONArray.java|public <E extends Enum<E>> E getEnum(Class<E> clazz, int index) throws JSONException|New
+.|||public <E extends Enum<E>> E optEnum(Class<E> clazz, int index)|New
+.|||public <E extends Enum<E>> E optEnum(Class<E> clazz, int index, E defaultValue)|New
+.||JSONObject|public <E extends Enum<E>> E getEnum(Class<E> clazz, String key) throws JSONException|New
+.|||public <E extends Enum<E>> E optEnum(Class<E> clazz, String key)|New
+.|||public <E extends Enum<E>> E optEnum(Class<E> clazz, String key, E defaultValue)|New
+.|https://github.com/stleary/JSON-java/issues/135|JSONArray.java|public BigDecimal getBigDecimal (int index) throws JSONException|New
+.|||public BigInteger getBigInteger (int index) throws JSONException|New
+.|||public BigInteger optBigInteger(int index, BigInteger defaultValue)|New
+.|||public BigDecimal optBigDecimal(int index, BigDecimal defaultValue)|New
+.||JSONObject.java|public BigInteger getBigInteger(String key) throws JSONException|New
+.|||public BigDecimal getBigDecimal(String key) throws JSONException|New
+.|||public BigInteger optBigInteger(String key, BigInteger defaultValue)|New
+.|||public BigDecimal optBigDecimal(String key, BigDecimal defaultValue)|New
+.|https://github.com/stleary/JSON-java/issues/132|JSONArray.java|public class JSONArray implements Iterable<Object>|Made iterable
+.|||public Iterator<Object> iterator()|New
