@@ -138,7 +138,7 @@ You can see the following PR requests for more information on why we are using J
 
 The library author specified this license, and is the only person authorized to change it.
 
-## what-api-changes-are-accepted
+## What API changes are accepted
 
 If you are considering changing the API, the best place to start is to look at what changes have been accepted in the past. As a rule, we maintain 100% backwards compatibility. Since the project reached maturity, only one public API method has been removed, and that was probably an oversight. Occasionally an argument can be made for adding a new API, or adding capabilities to an existing API. 
 
