@@ -4,6 +4,8 @@
 
 [How do you decide which pull requests to accept?](#how-do-you-decide-which-pull-requests-to-accept)
 
+[What API changes are accepted?](#what-api-changes-are-accepted)
+
 [Why isn't support included for Maven, Gradle, or any other tools?](#why-isnt-support-included-for-maven-gradle-or-any-other-tools)
 
 [Why isn't ordering allowed in JSONObjects?](#why-isnt-ordering-allowed-in-jsonobjects)
@@ -43,6 +45,24 @@ Any can submit pull requests. Please read the rest of this FAQ page for guidelin
 * Does it align with the specs? If not, it will probably not be accepted. It turns out there are gray areas in the specs. If this is in a gray area, it will likely be given the benefit of the doubt.
 * Does it change the behavior of the lib? If so, it will not be accepted, unless it fixes an egregious bug. This is happening less frequently now.
 * Has Douglas Crockford already spoken on this issue? If so, we follow his guidance. No exceptions.
+
+## what-api-changes-are-accepted
+
+In general we try to maintain 100% backwards compatibility. Since the project reached maturity, only one public API method has been removed, and that was probably an oversight. Occasionally an argument can be made for adding a new API, or making minimal changes to an existing one. Here is the history of those changes:
+
+Release | Pull Request | File | Method | Description 
+---|---|---|---|---
+Not released yet|400| XML.java | public static JSONObject toJSONObject(Reader reader) | New
+Not released yet||  | public static JSONObject toJSONObject(Reader reader, boolean keepStrings)| New
+Not released yet|| XMLTokener.java | public XMLTokener(Reader r)| New
+20180130||||
+20181018|362|XMLTokener.java |static String unescapeEntity(String e)|New
+
+(More to come)
+
+
+
+
 
 ## Why isn't support included for Maven, Gradle, or any other tools?
 
