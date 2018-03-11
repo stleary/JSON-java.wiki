@@ -197,7 +197,7 @@ Not released yet|400| XML.java | public static JSONObject toJSONObject(Reader re
 .|||public Object optQuery(JSONPointer jsonPointer)|New
 .||JSONObject.java|public Object query(JSONPointer jsonPointer)|New
 .|||public Object optQuery(JSONPointer jsonPointer)|New
-.|https://github.com/stleary/JSON-java/issues/288|XML.java|public static String unescape(String string)|New
+.|288|XML.java|public static String unescape(String string)|New
 .|||public static Object stringToValue(String string)|Remove @Deprecated annotation
 20160810|261|JSONArray.java|public String toString()|Remove @Override annotation
 20160807|253|JSONML.java|public static JSONArray toJSONArray(String string, boolean keepStrings) throws JSONException|New
@@ -218,7 +218,7 @@ Not released yet|400| XML.java | public static JSONObject toJSONObject(Reader re
 .||JSONObject.java|public Object query(String jsonPointer)|New
 .||JSONPointer.java|public class JSONPointer|New class
 .||JSONPointerException.java|public class JSONPointerException|New class
-.|https://github.com/stleary/JSON-java/issues/203|JSONArray.java|public List<Object> toList()|New
+.|203|JSONArray.java|public List<Object> toList()|New
 .||JSONObject.java|public Map<String, Object> toMap()|New
 20160212|185|JSONArray.java|public Writer write(Writer writer, int indentFactor, int indent)|Change to public
 .||JSONObject.java|public Writer write(Writer writer, int indentFactor, int indent)|Change to public
