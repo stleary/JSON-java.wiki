@@ -95,6 +95,7 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 * Adding new functionality will be considered. 
 * Changes to existing behavior that has been in place for a substantial period of time will only be accepted in the case of bugs where the existing behavior is clearly worse than the fix. 
 * Changes to recently added features will be evaluated on a case by case basis. 
+* If users report errors due to a bug fix or enhancement, the code change will be reverted.
 
 ## Some invalid JSON text is allowed by the parser. Shouldn't this be fixed?
 
