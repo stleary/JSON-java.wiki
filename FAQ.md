@@ -229,7 +229,7 @@ Not released yet|400| XML.java | public static JSONObject toJSONObject(Reader re
 20151123|159|JSONException.java|public JSONException(final String message)|Final String
 .|||public JSONException(final String message, final Throwable cause)|New
 .|||public JSONException(final Throwable cause)|Change to final
-.|||public Throwable getCause()|**REMOVED**
+.|||public Throwable getCause()|**REMOVED** to use super class implementation
 .|153|JSONArray.java|public JSONArray(Collection<?> collection) // change from <Object> to <?>
 .|||public JSONArray put(Collection<?> value)|From <Object> to <?>
 .|||public JSONArray put(Map<?, ?> value)|From <Object,Object> to <?,?>
