@@ -78,6 +78,7 @@ There are no current plans to support ordering. It is not expected that this wil
 The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](https://github.com/stleary/JSON-Java-unit-test), along with instructions for combining the tests with this app. They are not included in the project for the sake of developers who just want the library code and nothing more. It is not expected that this will ever change. Instructions to quickly and easily clone the 2 projects and execute the tests are included in the unit test project. 
 
 ## What is the goal of this project?
+
 * Continue in maintenance mode, in terms of stability, availability, and accessibility of the project
 * Make sure it continues to compile against new Java versions
 * Fix reported bugs.
@@ -87,11 +88,13 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 * Provide unit tests
 
 ## What kind of changes will be accepted for this project?
+
 * Bug fixes and incompatibilities with the specs are given high priority. 
 * Build enhancements will not be accepted (although build enhancements to the unit tests are welcome).
 * Style and formatting changes will not be accepted.
 * Adding new functionality will be considered. 
-* Changes to existing behavior will only be accepted in the case of bugs where the existing behavior is clearly worse than the fix. 
+* Changes to existing behavior that has been in place for a substantial period of time will only be accepted in the case of bugs where the existing behavior is clearly worse than the fix. 
+* Changes to recently added features will be evaluated on a case by case basis. 
 
 ## Some invalid JSON text is allowed by the parser. Shouldn't this be fixed?
 
