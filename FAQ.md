@@ -37,7 +37,7 @@
 
 ## Who is allowed to submit pull requests for this project?
 
-Any can submit pull requests. Please read the rest of this FAQ page for guidelines about what kinds of changes are being accepted.
+Anyone can submit pull requests. Please read the rest of this FAQ page for guidelines about what kinds of changes are being accepted.
 
 ## How do you decide which pull requests to accept?
 
