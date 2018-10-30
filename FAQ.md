@@ -172,7 +172,7 @@ If you are considering changing the API, the best place to start is to look at w
 
 ## Status of the XML code
 
-content tbd.
+XML conversions are supported in the JSONML and XML library components. Conversions can be problematic because there is no natural mapping between JSON and XML. There will probably always be requests to change how particular conversions are performed. Some additional latitude in customizing the library is allowed for these cases, as long as the existing default behavior is kept. The preferred implementation is to provide a configuration class to allow overriding certain custom conversions. See for example #412.
 
 ## Complete history of API changes since 2015
 
