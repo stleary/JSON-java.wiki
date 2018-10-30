@@ -32,6 +32,9 @@
 
 [What API changes are accepted?](#what-api-changes-are-accepted)
 
+[Status of the XML code](#status-of-the-xml-code)
+
+[Complete history of JSON-Java API changes since 2015](complete-history-of-json-java-api-changes-since-2015)
 
 ***
 
@@ -167,8 +170,9 @@ If you are considering changing the API, the best place to start is to look at w
 * XML unescape()
 * XMLToken unescapeEntity()
 
+## Status of the XML code
 
-**Here is the complete history of JSON-Java API changes since 2015:**
+## Complete history of JSON-Java API changes since 2015:
 
 Release | Pull Request | File | Method | Description 
 ---|---|---|---|---
