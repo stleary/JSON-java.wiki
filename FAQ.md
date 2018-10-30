@@ -34,7 +34,7 @@
 
 [Status of the XML code](#status-of-the-xml-code)
 
-[Complete history of JSON-Java API changes since 2015](complete-history-of-json-java-api-changes-since-2015)
+[Complete history of JSON-Java API changes since 2015](complete-history-of-json---java-api-changes-since-2015)
 
 ***
 
