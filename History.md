@@ -1,6 +1,3 @@
-Welcome to the JSON-java wiki! A reference application to demonstrate parsing JSON in Java
-
-**Note regarding the recent change of ownership:**
 
 This GitHub repository was created in 2010 by Douglas Crockford, who wrote the original JSON specification. In Feb 2015, he posted a request in the README to find a new owner. I have managed the repository under Douglas' guidance from Mar 2015 until Jan 2016, when ownership was transferred.
 
