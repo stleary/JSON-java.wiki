@@ -6,7 +6,9 @@ JSON-Java is a reference application for reading and writing JSON docs in Java. 
 ## Getting Started
 These are the primary classes, which you will interact with the most:
 * JSONObject: Stores JSON objects, which are enclosed in curly braces. A simple JSON object looks something like this:
+
     ``{ "hello" : "world" }``
+
   The most basic JSONObject API methods are:
 
     // Parse a JSON object from a String. There is also a constructor to parse an object from a stream.
@@ -21,6 +23,7 @@ These are the primary classes, which you will interact with the most:
 * JSONArray: Stores JSON arrays, which are enclosed in square brackets. A simple JSON array looks something like this:
 
     ``[ "hello", "world" ]``
+
   The most basic JSONArray API methods are:
     
     // Parse a JSON array from a String. There is also a constructor to parse an array from a stream.
