@@ -26,10 +26,11 @@ These are the primary classes, which you will interact with the most:
 
   The most basic JSONArray API methods are:
     
-    // Parse a JSON array from a String. There is also a constructor to parse an array from a stream.
-    JSONArray jsonArray = new JSONArray("[ \\"hello\" : \\"world\\" ]");
-    // Write a JSON document as a string. There is also an API to write to a stream.
-    jsonArray.toString();
+    ``// Parse a JSON array from a String. There is also a constructor to parse an array from a stream.
+    JSONArray jsonArray = new JSONArray("[ \\"hello\" : \\"world\\" ]");``
+
+    ``// Write a JSON document as a string. There is also an API to write to a stream.
+    jsonArray.toString();``
     
   You can also use the JSONArray get(), opt(), and put() methods to update the JSONObject.
 
