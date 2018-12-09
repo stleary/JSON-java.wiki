@@ -11,11 +11,11 @@ These are the primary classes, which you will interact with the most:
 
   The most basic JSONObject API methods are:
 
-    // Parse a JSON object from a String. There is also a constructor to parse an object from a stream.
+    ``// Parse a JSON object from a String. There is also a constructor to parse an object from a stream.
     JSONObject jsonObject = new JSONObject("{ \"hello\" : \"world\" }");
 
     // Write a JSON document as a string. There is also an API to write to a stream.
-    jsonObject.toString();
+    jsonObject.toString();``
 
 
   You can also use the JSONObject get(), opt(), and put() methods to update the JSONObject.
