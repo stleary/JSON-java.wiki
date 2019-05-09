@@ -70,7 +70,7 @@ To build this project you can simply run `javac *.java`. If you want to make you
 
 ## Why isn't ordering allowed in JSONObjects?
 
-Support for ordering is one of the most popular requests, along with adding some type of build support. However, from the JSON spec [RFC 7159](https://tools.ietf.org/html/rfc7159): "An object is an unordered collection of zero or more name/value pairs".  As a reference app, the design is required to stay as close to the spec as possible, so ordering in JSONObjects is not supported.
+Support for ordering is one of the most popular requests, along with adding some type of build support. However, from the JSON spec [RFC 8259](https://tools.ietf.org/html/rfc8259): "An object is an unordered collection of zero or more name/value pairs".  As a reference app, the design is required to stay as close to the spec as possible, so ordering in JSONObjects is not supported.
 
 ## Will ordering ever be allowed in JSONObjects?
 
@@ -85,7 +85,7 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 * Continue in maintenance mode, in terms of stability, availability, and accessibility of the project
 * Make sure it continues to compile against new Java versions
 * Fix reported bugs.
-* Maintain compatibility with RFC 7159 and ECMA-404
+* Maintain compatibility with RFC 8259 and ECMA-404
 * Avoid any actions that would affect the ability of users to access and use the software
 * Provide some technical documentation and answer questions regarding the project design and use
 * Provide unit tests
