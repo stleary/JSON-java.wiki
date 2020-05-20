@@ -50,6 +50,8 @@ mvn clean deploy
 ````
 
 View the new release here:
+
 [https://oss.sonatype.org](https://oss.sonatype.org)
+
 Search for group: org.json artifact: json
 
