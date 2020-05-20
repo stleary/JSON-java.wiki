@@ -44,7 +44,12 @@ On your local machine, create a file ~/m2/settings.xml with these contents:
 Open a bash shell and execute this script (I just typed the commands manually in a bash shell): 
 ./package.sh
 
-The main part is to execute from the dist directory:
+The main part is to execute this from the dist directory. If successful, your project will be deployed to maven central.
 ````
 mvn clean deploy
 ````
+
+View the new release here:
+[https://oss.sonatype.org](https://oss.sonatype.org)
+Search for group: org.json artifact: json
+
