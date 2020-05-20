@@ -12,3 +12,39 @@ JSON-Java releases are only for the purpose of checkpointing code changes for th
 @BGehrels is responsible for creating new Maven repository releases.
 
 For more information, see [https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
+
+
+
+New steps, to be integrated into the preceding steps soon. 
+With main and test in the same project, just create a single JSON-Java release.
+
+The project is hosted by Sonatype and published to the Maven Central repository.
+
+**One time task**
+* Start here: [https://central.sonatype.org/pages/ossrh-guide.html](https://central.sonatype.org/pages/ossrh-guide.html)
+* Create an account to open a Jira case. This account will be the same one you will use to deploy new releases to Maven Central. 
+* When claiming the org.json namespace, mention the current owner by sonatype username in the JIRA ticket, and send the owner an email with the ticket number. After the previous owner approves, they will handover the project. 
+
+On your local machine, create a file ~/m2/settings.xml with these contents:
+````
+<?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.1.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0 http://maven.apache.org/xsd/settings-1.1.0.xsd">
+  <servers>
+    <server>
+      <id>ossrh</id>
+      <username>yourSonatypeUsername</username>
+      <password>yourSonatypePassword</password>
+    </server>
+  </servers>
+</settings>
+````
+
+Open a bash shell and execute this script (I just typed the commands manually in a bash shell): 
+./package.sh
+
+The main part is to execute from the dist directory:
+````
+mvn clean deploy
+````
