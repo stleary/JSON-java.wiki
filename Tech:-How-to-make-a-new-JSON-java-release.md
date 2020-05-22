@@ -54,4 +54,6 @@ View the new release here:
 [https://oss.sonatype.org](https://oss.sonatype.org)
 
 Search for group: org.json artifact: json
+You need to do one more action: Release. Bring up your project, the release button will be at top of page,
+just click and wait about 10 minutes.
 
