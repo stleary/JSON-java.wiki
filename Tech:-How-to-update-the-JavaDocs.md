@@ -11,7 +11,7 @@ javadoc -d \JSON-Java\docs -link https://docs.oracle.com/javase/7/docs/api/ org.
 ````
 
 Open a PR to replace the directory contents.
-To perform the initial link from stleary.github.io, 
+To perform the initial link from stleary.github.io, TBD
 
 For more information see:
 [https://github.blog/2016-08-22-publish-your-project-documentation-with-github-pages/](https://github.blog/2016-08-22-publish-your-project-documentation-with-github-pages/)
