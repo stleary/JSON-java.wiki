@@ -1,17 +1,22 @@
-The JSON-Java JavaDocs reside in the top-level /docs directory of the project.
+For now, the JSON-Java JavaDocs reside in the root directory of the gh-pages branch of the repository.
 
-This is a special-purpose directory that is known to GitHub pages. By referencing this project directory from http://stleary.github.io/JSON-java/, we can keep the source code and JavaDocs in the same repository.
+This branch is linked to the GitHub webpage via the GitHub Pages section in Settings.
+The GitHub pages content is taken from the / (root) directory of the gh-pages branch, and is published at http://stleary.github.io/JSON-java/
 
-JavaDocs should be updated whenever the source JavaDocs are changed. For now, this is a manual step performed by the project owner when PRs are merged.
+JavaDocs should be manually updated whenever the source JavaDocs are changed. For now, this is a manual step performed by the project owner when PRs are merged.
 To update the JavaDocs and link to the oracle v7 docs, execute these commands (assumes the project repo is in the JSON-Java directory):
 
 ````
+git checkout master
+git pull
+git checkout gh-pages
+git merge master
 cd JSON-Java\src\main\java
-javadoc -d \JSON-Java\docs -link https://docs.oracle.com/javase/7/docs/api/ org.json
+javadoc -d \JSON-Java -link https://docs.oracle.com/javase/7/docs/api/ org.json
+Push to the GitHub upstream repository
 ````
 
-Open a PR to replace the directory contents.
-To perform the initial link from stleary.github.io, TBD
+At some point in the future, the JavaDocs will be generated on merge by an action in pipeline.xml.
 
 For more information see:
 
