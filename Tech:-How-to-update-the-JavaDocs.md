@@ -14,6 +14,7 @@ Open a PR to replace the directory contents.
 To perform the initial link from stleary.github.io, TBD
 
 For more information see:
+
 [https://github.blog/2016-08-22-publish-your-project-documentation-with-github-pages/](https://github.blog/2016-08-22-publish-your-project-documentation-with-github-pages/)
 
 [https://docs.github.com/en/free-pro-team@latest/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site](https://docs.github.com/en/free-pro-team@latest/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
