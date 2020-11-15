@@ -60,7 +60,7 @@ Create ~/m2/settings.xml with these contents:
 CD to the JSON-Java local repository
 
 ````
-mvn clean deploy
+mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"
 ````
 
 If successful, your project will be deployed to maven central.
