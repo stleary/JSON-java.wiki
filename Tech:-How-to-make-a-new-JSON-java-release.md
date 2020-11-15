@@ -34,6 +34,7 @@ chmod 400 /(directory)/.gnupg/gpg.conf
 chmod 600 /(directory)/.gnupg
 $ gpg --keyserver keys.gnupg.net --send-keys (output from list-keys)
 gpg: sending key (key) to hkp server keys.gnupg.net
+````
 
 **Third One time task to be done by the person responsible for Maven releases**
 On your local machine, open a bash shell. 
