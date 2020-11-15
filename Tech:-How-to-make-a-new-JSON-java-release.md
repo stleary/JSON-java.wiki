@@ -37,8 +37,11 @@ gpg: sending key (key) to hkp server keys.gnupg.net
 ````
 
 **Third One time task to be done by the person responsible for Maven releases**
+
 On your local machine, open a bash shell. 
+
 Create ~/m2/settings.xml with these contents:
+
 ````
 <?xml version="1.0" encoding="UTF-8"?>
 <settings xmlns="http://maven.apache.org/SETTINGS/1.1.0"
@@ -55,6 +58,7 @@ Create ~/m2/settings.xml with these contents:
 ````
 
 CD to the JSON-Java local repository
+
 ````
 mvn clean deploy
 ````
