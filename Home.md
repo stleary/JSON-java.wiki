@@ -1,44 +1,28 @@
-# Welcome to the JSON-java wiki! A reference application to demonstrate parsing JSON in Java
+# Welcome to the JSON-java wiki
 
 ## Introduction
 JSON-Java is a reference application for reading and writing JSON docs in Java. It was written by Douglas Crockford, who first specified the JSON document format. It works by parsing and storing JSON text inside of POJOs - [Plain Old Java Objects](https://en.wikipedia.org/wiki/Plain_old_Java_object). This allows your Java code to navigate into the doc, read,  update, and write the JSON document. 
 
-## Getting Started
-These are the primary classes, which you will interact with the most:
-* JSONObject: Stores JSON objects, which are enclosed in curly braces. A simple JSON object looks something like this:
+## Quick Start
+The primary purpose of this project is to show how to parse and emit JSON documents in Java. There are two primary classes:
+* JSONObject: Parse a JSON object from a String, update the JSON, and emit it as a String.
+* JSONArray: Parse a JSON array from a String, update the JSON, and emit it as a String.
 
-    ``{ "hello" : "world" }``
+### Parsing JSON documents
+For the purposes of this project, a JSON doc is a valid JSON text string that begins with '{' or '['. JSON text that consists entirely of a string or primitive type is represented by the corresponding Java type and is not parsed or emitted by this library. If the text string begins with '{', it should be parsed by creating a new JSONObject(String). If the text begins with '[', it should be parsed by creating a new JSONArray(String).
 
-  The most basic JSONObject API methods are:
+### Other ways to create JSON classes
+* Create a new JSONObject() and populate the instance by calling put*(), putOpt*(), append(), and accumulate() API methods. 
+* Create a new JSONArray() and populate the instance by calling put*(), putOpt*(), putAll(), and addAll() API methods.
+* JSON text that is accessed via a Reader object can be parsed with a JSONTokener. Here is an example using a JSONObject. The reader should be closed by the calling code after the JSONObject is created.
+````
+        Reader reader;
+        /* initialize the reader */
+        JSONObject jsonObject = new JSONObject(new JSONTokener(reader));
+````
 
-    ``// Parse a JSON object from a String. There is also a constructor to parse an object from a stream.
-    JSONObject jsonObject = new JSONObject("{ \"hello\" : \"world\" }");``
-
-    ``// Write a JSON document as a string. There is also an API to write to a stream.
-    jsonObject.toString();``
-
-
-  You can also use the JSONObject get(), opt(), and put() methods to update the JSONObject.
-
-* JSONArray: Stores JSON arrays, which are enclosed in square brackets. A simple JSON array looks something like this:
-
-    ``[ "hello", "world" ]``
-
-  The most basic JSONArray API methods are:
-    
-    ``// Parse a JSON array from a String. There is also a constructor to parse an array from a stream.
-    JSONArray jsonArray = new JSONArray("[ \\"hello\" : \\"world\\" ]");``
-
-    ``// Write a JSON document as a string. There is also an API to write to a stream.
-    jsonArray.toString();``
-    
-  You can also use the JSONArray get(), opt(), and put() methods to update the JSONObject.
-
-### Basic Operations
+### Emitting JSON documents
+Calling jsonObject.toString() or jsonArray.toString() will cause the instance to emit its contents as a syntactically correct JSON document without blank-space chars. An empty JSONObject will emit "{}". An empty JSONArray will emit "[]". Formatted output can be obtained by calling jsonObject.toString(int) or jsonArray.toString(int), where the int parameter indicates the indentation.
 
 
-
-
-
-## Additional Capabilities
 
