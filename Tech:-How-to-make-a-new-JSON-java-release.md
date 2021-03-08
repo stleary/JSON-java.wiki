@@ -16,6 +16,7 @@ We also publish new releases to the Maven repository. The Maven JSON-Java projec
 * When claiming the org.json namespace, mention the current owner by sonatype username in the JIRA ticket, and send the owner an email with the ticket number. After the previous owner approves, they will handover the project. 
 
 **Second One time task to be done by the person responsible for Maven releases**
+**Or when starting out with a new laptop**
 ````
 Create and upload gpg keys GitHub and a key server from the bash shell.
 # create a new key, using name, comment, email, and passphrase
@@ -37,6 +38,7 @@ gpg: sending key (key) to hkp server keys.gnupg.net
 ````
 
 **Third One time task to be done by the person responsible for Maven releases**
+**Or when starting out with a new laptop**
 
 On your local machine, open a bash shell. 
 
