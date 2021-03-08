@@ -60,6 +60,9 @@ Create ~/m2/settings.xml with these contents:
 CD to the JSON-Java local repository
 
 ````
+git checkout master
+git pull
+git status # to confirm no local changes
 mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"
 ````
 
