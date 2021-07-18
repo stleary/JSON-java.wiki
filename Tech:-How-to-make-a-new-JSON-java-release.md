@@ -19,6 +19,7 @@ We also publish new releases to the Maven repository. The Maven JSON-Java projec
 **Or when starting out with a new laptop**
 ````
 Create and upload gpg keys GitHub and a key server from the bash shell.
+
 # create a new key, using name, comment, email, and passphrase
 gpg --gen-key  
 # look for the 'sec' line
@@ -26,15 +27,18 @@ gpg --list-secret-keys --keyid-format long 
 # may not need this
 git config user.signingkey (your secret key)
 # get your public key
-gpg --armor --export (your secret key)
+gpg --armor --export (your secret key pub string)
 # In GitHub, click your profile pic, select settings > ssh & gpg keys, add the entire public key including framing
 # Get your public key hash (I think)
 gpg --list-keys
-# make sure your permissions are good
+# may not need this - these files seem not to found here anymore - make sure your permissions are good 
 chmod 400 /(directory)/.gnupg/gpg.conf
 chmod 600 /(directory)/.gnupg
-$ gpg --keyserver keys.gnupg.net --send-keys (output from list-keys)
-gpg: sending key (key) to hkp server keys.gnupg.net
+# recently keys.gnupg.net seems to have been deprecated, specify a different one
+# $ gpg --keyserver keys.gnupg.net --send-keys (output from list-keys)
+$ gpg --keyserver keyserver.ubuntu.com --send-keys (pub key string from list-keys)
+gpg: sending key (key) to hkp://keyserver.ubuntu.com
+
 ````
 
 **Third One time task to be done by the person responsible for Maven releases**
