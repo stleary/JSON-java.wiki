@@ -17,6 +17,8 @@ We also publish new releases to the Maven repository. The Maven JSON-Java projec
 
 **Second One time task to be done by the person responsible for Maven releases**
 **Or when starting out with a new laptop**
+
+For an update on recently deprecated key servers, see [https://central.sonatype.org/publish/requirements/gpg/#distributing-your-public-key](https://central.sonatype.org/publish/requirements/gpg/#distributing-your-public-key)
 ````
 Create and upload gpg keys GitHub and a key server from the bash shell.
 
