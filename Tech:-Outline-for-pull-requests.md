@@ -1,18 +1,18 @@
-**What problem does this code solve?**
+**\*\*What problem does this code solve?\*\***
 
-**Risks**
+**\*\*Risks\*\***
 
-**Changes to the API?**
+**\*\*Changes to the API?\*\***
 
-**Will this require a new release?**
+**\*\*Will this require a new release?\*\***
 
-**Should the documentation be updated?**
+**\*\*Should the documentation be updated?\*\***
 
-**Does it break the unit tests?**
+**\*\*Does it break the unit tests?\*\***
 
-**Was any code refactored in this commit?**
+**\*\*Was any code refactored in this commit?\*\***
 
-**Review status**
+**\*\*Review status\*\***
 
 
 Notes:
