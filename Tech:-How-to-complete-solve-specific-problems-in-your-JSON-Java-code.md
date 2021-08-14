@@ -1,6 +1,6 @@
 #### Table of contents
 
-[Objects in collections need to have override option from reflection-based variable detection](#objects-in-collections-need-to-have-override-option-from-reflection-based-variable-detection]
+- [Objects in collections need to have override option from reflection-based variable detection](#objects-in-collections-need-to-have-override-option-from-reflection-based-variable-detection)
 
 ***
 
