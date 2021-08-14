@@ -1,4 +1,12 @@
-# Objects in collections needs to have override option from reflection-based variable detection #544
+#### Table of contents
+
+[Objects in collections need to have override option from reflection-based variable detection](#objects-in-collections-need-to-have-override-option-from-reflection-based-variable-detection]
+
+***
+
+## Objects in collections need to have override option from reflection-based variable detection 
+
+Seen in issue #544
 
         // This should work without having to modify the library. This solution uses JSONStrings and assumes that you have control over the classes in your collection.
 
