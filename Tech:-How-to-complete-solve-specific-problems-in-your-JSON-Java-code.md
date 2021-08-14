@@ -6,7 +6,7 @@
 
 ## Objects in collections need to have override option from reflection-based variable detection 
 
-Seen in issue #544
+Lots more information is available in the original issue: [#544](https://github.com/stleary/JSON-java/issues/544)
 
         // This should work without having to modify the library. This solution uses JSONStrings and assumes that you have control over the classes in your collection.
 
