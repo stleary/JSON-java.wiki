@@ -8,6 +8,8 @@
 
 [Why isn't support included for Maven, Gradle, or any other tools?](#why-isnt-support-included-for-maven-gradle-or-any-other-tools)
 
+[Why don't you accept pull requests with extensive formatting changes?(#why-dont-you-accept-pull-requests-with-extensive-formatting-changes?)
+
 [Why isn't ordering allowed in JSONObjects?](#why-isnt-ordering-allowed-in-jsonobjects)
 
 [Will ordering ever be allowed in JSONObjects?](#will-ordering-ever-be-allowed-in-jsonobjects)
@@ -74,6 +76,9 @@ To build this project you can simply run `javac *.java`. If you want to make you
  * `move *.class org\json`
  * `jar cf json-java.jar org`
 
+## Why don't you accept pull requests with extensive formatting changes?
+
+It's OK if your PR has some lines that are non-standard (i.e. that have a different format than the majority of the files in the project), but files that contain nothing but formatting changes will not be accepted. It's difficult to hand-check a set of 50 or so files where almost every line has changed. And even if that was practical, there is no universal standard for formatting. Your idea of the preferred formatting may be different from someone else's. 
 
 ## Why isn't ordering allowed in JSONObjects?
 
