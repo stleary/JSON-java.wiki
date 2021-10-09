@@ -8,7 +8,7 @@
 
 [Why isn't support included for Maven, Gradle, or any other tools?](#why-isnt-support-included-for-maven-gradle-or-any-other-tools)
 
-[Why don't you accept pull requests with extensive formatting changes?](#why-dont-you-accept-pull-requests-with-extensive-formatting-changes?)
+[Why don't you accept pull requests with extensive formatting changes?](#why-dont-you-accept-pull-requests-with-extensive-formatting-changes)
 
 [Why isn't ordering allowed in JSONObjects?](#why-isnt-ordering-allowed-in-jsonobjects)
 
