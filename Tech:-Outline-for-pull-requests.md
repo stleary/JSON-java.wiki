@@ -1,18 +1,26 @@
 **\*\*What problem does this code solve?\*\***
 
+
 **\*\*Risks\*\***
+
 
 **\*\*Changes to the API?\*\***
 
+
 **\*\*Will this require a new release?\*\***
+
 
 **\*\*Should the documentation be updated?\*\***
 
+
 **\*\*Does it break the unit tests?\*\***
+
 
 **\*\*Was any code refactored in this commit?\*\***
 
+
 **\*\*Review status\*\***
+
 
 
 Notes:
