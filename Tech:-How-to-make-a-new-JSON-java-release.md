@@ -48,7 +48,7 @@ gpg: sending key (key) to hkp://keyserver.ubuntu.com
 
 On your local machine, open a bash shell. 
 
-Create ~/m2/settings.xml with these contents:
+**Create ~/m2/settings.xml with these contents:**
 
 ````
 <?xml version="1.0" encoding="UTF-8"?>
@@ -65,7 +65,7 @@ Create ~/m2/settings.xml with these contents:
 </settings>
 ````
 
-CD to the JSON-Java local repository
+**cd to the JSON-Java local repository**
 
 ````
 git checkout master
@@ -74,7 +74,11 @@ git status # to confirm no local changes
 mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"
 ````
 
-If successful, your project will be deployed to maven central.
+**You need to do one more action: Release**
+
+Bring up your project, click the Staging Repositories tab. The release button will be at top of the page. Select your project when it appears. It may take a few minutes for the project to appear, and a few more minutes for the release button to activate. Just wait and click when you can.
+
+**If successful, your project will be deployed to maven central**
 
 View the new release here:
 
@@ -82,8 +86,5 @@ View the new release here:
 
 Search for group: org.json artifact: json
 
-You need to do one more action: Release. 
-
-Bring up your project, click the Staging Repositories tab. The release button will be at top of the page. Select your project when it appears. It may take a few minutes for the project to appear, and a few more minutes for the release button to activate. Just wait and click when you can.
 
 Reference: https://github.com/BGehrels/JSON-java
