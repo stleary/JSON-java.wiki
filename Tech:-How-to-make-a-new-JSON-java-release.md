@@ -84,6 +84,6 @@ Search for group: org.json artifact: json
 
 You need to do one more action: Release. 
 
-Bring up your project, click the Staging Repositories tab. The release button will be at top of page, just click and wait about 10 minutes.
+Bring up your project, click the Staging Repositories tab. The release button will be at top of the page. Select your project when it appears. It may take a few minutes for the project to appear, and a few more minutes for the release button to activate. Just wait and click when you can.
 
 Reference: https://github.com/BGehrels/JSON-java
