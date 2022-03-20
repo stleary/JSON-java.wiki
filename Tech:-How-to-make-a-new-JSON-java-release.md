@@ -79,13 +79,11 @@ On a Windows PC you will be prompted for the passphrase again in a popup window.
 
 **You need to do one more action: Release**
 
-Navigate to [https://oss.sonatype.org](https://oss.sonatype.org). To bring up your project, click the Staging Repositories tab. The release button will be at top of the page, midleft. Select your project when it appears. It may take a few minutes for the project to appear, and a few more minutes for the release button to activate. Just wait and click when you can.
+Navigate to [https://oss.sonatype.org](https://oss.sonatype.org) and login. To bring up your project, click the Staging Repositories tab to view your repo. Select your project when it appears, it may take a few minutes. Look for The release button will be at top of the page, mid left. It may take a few minutes for it to activate. Just wait and click when you can.
 
 **If successful, your project will be deployed to maven central**
 
-View the new release here:
-
-[https://oss.sonatype.org](https://oss.sonatype.org)
+You may have to wait minutes or hours, for the deploy to publish. When it does, you can click the tag in Readme, or the Just the Jar button, to confirm your new release.
 
 Search for group: org.json artifact: json
 
