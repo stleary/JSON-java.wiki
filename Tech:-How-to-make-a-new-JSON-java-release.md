@@ -75,9 +75,11 @@ git status # to confirm no local changes
 mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"
 ````
 
+On a Windows PC you will be prompted for the passphrase again in a popup window. Enter it again.
+
 **You need to do one more action: Release**
 
-Bring up your project, click the Staging Repositories tab. The release button will be at top of the page. Select your project when it appears. It may take a few minutes for the project to appear, and a few more minutes for the release button to activate. Just wait and click when you can.
+Navigate to [https://oss.sonatype.org](https://oss.sonatype.org). To bring up your project, click the Staging Repositories tab. The release button will be at top of the page, midleft. Select your project when it appears. It may take a few minutes for the project to appear, and a few more minutes for the release button to activate. Just wait and click when you can.
 
 **If successful, your project will be deployed to maven central**
 
