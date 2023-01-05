@@ -49,8 +49,7 @@ Anyone can submit pull requests. Please read the rest of this FAQ page for guide
 ## How do you decide which pull requests to accept?
 
 * Does it call out a bug that needs to be fixed? If so, it goes to the top of the list.
-* Does it fix a major user inconvenience? These are given high priority as well.
-* Does it align with the specs? If not, it will probably not be accepted. It turns out there are gray areas in the specs. If this is in a gray area, it will likely be given the benefit of the doubt.
+* Does it align with the specs? If not, it will not be accepted. 
 * Does it change the behavior of the lib? If so, it will not be accepted, unless it fixes an egregious bug. This is happening less frequently now.
 * Has Douglas Crockford already spoken on this issue? If so, we follow his guidance. No exceptions.
 
@@ -104,13 +103,7 @@ The unit tests can be found in [https://github.com/stleary/JSON-Java-unit-test](
 
 ## What kind of changes will be accepted for this project?
 
-* Bug fixes and incompatibilities with the specs are given high priority. 
-* Build enhancements will not be accepted (although build enhancements to the unit tests are welcome).
-* Style and formatting changes will not be accepted.
-* Adding new functionality will be considered. 
-* Changes to existing behavior that has been in place for a substantial period of time will only be accepted in the case of bugs where the existing behavior is clearly worse than the fix. 
-* Changes to recently added features will be evaluated on a case by case basis. 
-* If users report errors due to a bug fix or enhancement, the code change will be reverted.
+* Bug fixes and incompatibilities with the specs.
 
 ## Some invalid JSON text is allowed by the parser. Shouldn't this be fixed?
 
@@ -123,9 +116,7 @@ It can be found on maven central. You can download the release version you like 
 ## My change fixes a bug. Why won't you accept it?
 
 The most common reason for not accepting a valid bug fix is when it will result in a change 
-to the API or behavior of the code. We want to fix as many bugs as possible, but we also 
-don't want existing users' code to break just because they upgraded to a newer version of 
-the library. Changes to existing behavior will only be accepted in the case of bugs 
+to the API or behavior of the code. Changes to existing behavior will only be accepted in the case of bugs 
 where the existing behavior is clearly worse than the fix.
 
 ## I want to add an external lib to the project
@@ -152,39 +143,6 @@ You can see the following PR requests for more information on why we are using J
 * https://github.com/stleary/JSON-java/pull/195 (VPS hosting only has older Java releases available)
 * https://github.com/stleary/JSON-java/issues/197 (IBM WebSphere Application Server [WAS] versions 8.0 and 8.5)
     * As of 2017-07-11, Webshere 8.5 is the latest main version available and ships with Java6. However, it can be configured with patches from IBM to run on java 7 or java 8: https://www.ibm.com/developerworks/community/blogs/aimsupport/entry/installing_optional_java_7_x_on_websphere_application_server_8_5_0_0?lang=en
-
-## Can you change the license to remove the "The Software shall be used for Good, not Evil." line?
-
-The library author specified this license, and is the only person authorized to change it.
-
-## What API changes are accepted
-
-If you are considering changing the API, the best place to start is to look at what changes have been accepted in the past. As a rule, we maintain 100% backwards compatibility. Since the project reached maturity, only one public API method has been removed, and that was probably an oversight. Occasionally an argument can be made for adding a new API, or adding capabilities to an existing API. 
-
-**Support for the following types has been added:**
-* BigNumber
-* BigDecimal
-* Enum
-* Float
-* Number
-
-**Parsed data access has been facilitated with these changes:**
-* JSONPointer
-* JSONObject toMap()
-* JSONArray toList()
-
-**User control of parsing has been enhanced:**
-* JSONML, XML keepStrings parameter
-* JSONObject, JSONArray reader parameter
-
-**User control of output has been improved:**
-* JSONArray, JSONObject write() methods
-* XML unescape()
-* XMLToken unescapeEntity()
-
-## Status of the XML code
-
-XML conversions are supported in the JSONML and XML library components. Conversions can be problematic because there is no natural mapping between JSON and XML. There will probably always be requests to change how particular conversions are performed. Some additional latitude in customizing the library is allowed for these cases, as long as the existing default behavior is kept. The preferred implementation is to provide a configuration class to allow overriding certain custom conversions. See for example #412.
 
 ## Complete history of API changes since 2015
 
