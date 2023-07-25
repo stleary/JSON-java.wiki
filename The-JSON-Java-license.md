@@ -1,2 +1,2 @@
-The license for this library is based on the open source MIT license, but includes this additional text: "The software shall be used for good, not evil.". There are no plans to change the text of the license. 
+Public Domain
 
