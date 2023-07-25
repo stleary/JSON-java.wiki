@@ -32,8 +32,6 @@
 
 [What version of Java does this project require?](#what-version-of-java-does-this-project-require)
 
-[Can you change the license to remove the "The Software shall be used for Good, not Evil." line?](#can-you-change-the-license-to-remove-the-the-software-shall-be-used-for-good-not-evil-line)
-
 [What API changes are accepted?](#what-api-changes-are-accepted)
 
 [Status of the XML code](#status-of-the-xml-code)
