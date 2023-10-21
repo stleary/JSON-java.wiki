@@ -49,6 +49,9 @@ Anyone can submit pull requests. Please read the rest of this FAQ page for guide
 * Does it call out a bug that needs to be fixed? If so, it goes to the top of the list.
 * Does it align with the specs? If not, it will not be accepted. 
 * Does it change the behavior of the lib? If so, it will not be accepted, unless it fixes an egregious bug. This is happening less frequently now.
+* Does it compile with Java 6? In general, code that cannot be compiled with Java6 will not be accepted. To check your code, download and install the Java6 JDK, then execute these commands from the root directory:
+  * cd src/main/java
+  * javac org/json/*java
 * Has Douglas Crockford already spoken on this issue? If so, we follow his guidance. No exceptions.
 
 ## How are vulnerabilities and exploits handled?
