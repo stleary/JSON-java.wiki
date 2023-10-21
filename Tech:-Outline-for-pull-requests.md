@@ -1,6 +1,9 @@
 **\*\*What problem does this code solve?\*\***
 
 
+**\*\*Does the code still compile with Java6?\*\***
+
+
 **\*\*Risks\*\***
 
 
