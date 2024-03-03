@@ -8,7 +8,7 @@ JSON-Java releases are only for the purpose of checkpointing code changes for th
 * Update Release.md with the release number and title.
 * Update the pom.xml with your release version and push to remote repository: `<version>20201115</version>`
 * Make a PR and immediately merge the branch to master.
-* On GitHub, navigate to Releases > Draft a new release. Enter the release label. Choose the release branch. Usually, this will be the master branch. For the title, the release number will suffice. In the description, include a table in reverse chronological order of links to merged pull requests and 1-line descriptions. The top of the list should contain the latest pull request, and the bottom should contain the first pull request after the last release.
+* On GitHub, navigate to Releases > Draft a new release. Choose a tag > (enter your release number) > Click Create new tag. Under Target, choose the master branch. For the title, use the release number. In the description, include a table in reverse chronological order of links to merged pull requests and 1-line descriptions. The top of the list should contain the latest pull request, and the bottom should contain the first pull request after the last release.
 
 For more information about GitHub releases, see [https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
 
