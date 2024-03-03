@@ -2,10 +2,12 @@ JSON-Java releases are only for the purpose of checkpointing code changes for th
 
 * Decide on a commit checkpoint. Usually, this will be the latest commit.
 * Decide on a release label. We do not use semantic versioning for several reasons. Historical Maven releases have been by date, and changing the release label format could cause misordering in the Maven repository. The project is in maintenance mode - no design or major API changes are being accepted, so there is no need for major/minor or other release sequences. Instead, we use a simple date format: YYYYMMDD, which is the date of the release.
-* You can do the file updates on a branch, then merge without review, to keep all of your changes in one place.
+
+* Create a pre-release branch and make these changes:
 * Update README.md "Click here" tag for the latest release. Note that it won't be accessible until the release is completed. The actual visible release number will be updated then as well (you don't change the tag image, it is remote).
 * Update Release.md with the release number and title.
 * Update the pom.xml with your release version and push to remote repository: `<version>20201115</version>`
+* Make a PR and immediately merge the branch to master.
 * On GitHub, navigate to Releases > Draft a new release. Enter the release label. Choose the release branch. Usually, this will be the master branch. For the title, the release number will suffice. In the description, include a table in reverse chronological order of links to merged pull requests and 1-line descriptions. The top of the list should contain the latest pull request, and the bottom should contain the first pull request after the last release.
 
 For more information about GitHub releases, see [https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
