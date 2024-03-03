@@ -89,7 +89,7 @@ Navigate to [https://oss.sonatype.org](https://oss.sonatype.org) and login. To b
 
 **If successful, your project will be deployed to maven central**
 
-You may have to wait minutes or hours, for the deploy to publish. When it does, you can click the tag in Readme, or the Just the Jar button, to confirm your new release.
+You may have to wait minutes, hours, or days for the deploy to publish. When it does, you can click the tag in Readme, or the Just the Jar button, to confirm your new release.
 
 Search for group: org.json artifact: json
 
