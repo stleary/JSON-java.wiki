@@ -71,6 +71,9 @@ On your local machine, open a bash shell.
 
 **cd to the JSON-Java local repository**
 
+**IMPORTANT**
+Make sure you are using Java 8. On a mac with jenv, execute something like: `jenv global 1.8`
+
 ````
 git checkout master
 git pull
