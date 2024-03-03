@@ -89,9 +89,11 @@ You may have to wait minutes or hours, for the deploy to publish. When it does, 
 Search for group: org.json artifact: json
 
 **Update the JavaDocs**
+
 Someday this will be added to one of the pipelines. Until recently, the API never changed so this was not an urgent issue. 
 But ongoing opt-in changes for the ParserConfiguration classes have resulted in a need to update at least every release.
 Go to this page and follow the instructions. Note that it can take up to an hour for the changes to be published:
+
 [https://github.com/stleary/JSON-java/wiki/Tech:-How-to-update-the-JavaDocs](https://github.com/stleary/JSON-java/wiki/Tech:-How-to-update-the-JavaDocs)
 
 
