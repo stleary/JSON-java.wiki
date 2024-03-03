@@ -78,7 +78,7 @@ mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"
 
 On a Windows PC you will be prompted for the passphrase again in a popup window. Enter it again.
 
-**You need to do one more action: Release**
+**Perform the Maven Release**
 
 Navigate to [https://oss.sonatype.org](https://oss.sonatype.org) and login. To bring up your project, click the Staging Repositories tab to view your repo. Select your project when it appears, it may take a few minutes. Look for The release button will be at top of the page, mid left. It may take a few minutes for it to activate. Just wait and click when you can. If prompted for a description, just enter the release number.
 
@@ -87,6 +87,12 @@ Navigate to [https://oss.sonatype.org](https://oss.sonatype.org) and login. To b
 You may have to wait minutes or hours, for the deploy to publish. When it does, you can click the tag in Readme, or the Just the Jar button, to confirm your new release.
 
 Search for group: org.json artifact: json
+
+**Update the JavaDocs**
+Someday this will be added to one of the pipelines. Until recently, the API never changed so this was not an urgent issue. 
+But ongoing opt-in changes for the ParserConfiguration classes have resulted in a need to update at least every release.
+Go to this page and follow the instructions. Note that it can take up to an hour for the changes to be published:
+[https://github.com/stleary/JSON-java/wiki/Tech:-How-to-update-the-JavaDocs](https://github.com/stleary/JSON-java/wiki/Tech:-How-to-update-the-JavaDocs)
 
 
 Reference: https://github.com/BGehrels/JSON-java
