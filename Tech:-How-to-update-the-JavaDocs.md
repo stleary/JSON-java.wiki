@@ -19,6 +19,8 @@ git commit
 git push 
 ````
 
+Note that it can take up to an hour for the changes to be published.
+
 At some point in the future, the JavaDocs will be generated on merge by an action in pipeline.xml.
 
 For more information see:
