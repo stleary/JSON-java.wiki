@@ -34,6 +34,8 @@
 
 [What API changes are accepted?](#what-api-changes-are-accepted)
 
+[What if I want to refactor the code?](#what-if-i-want-to-refactor-the-code)
+
 [Status of the XML code](#status-of-the-xml-code)
 
 [Complete history of JSON-Java API changes since 2015](#complete-history-of-api-changes-since-2015)
@@ -107,6 +109,10 @@ The unit tests are included in the project. To execute them, use either of these
 ## What kind of changes will be accepted for this project?
 
 * Bug fixes and incompatibilities with the specs.
+
+## What if I want to refactor the code?
+
+Unsolicited pull requests to refactor large parts of the code are considered high risk and will not be accepted. If you want to do some refactoring, then it is recommended to open an issue to discuss what you think is wrong, and how to fix it. If the change is approved you can submit a pull request. You can improve the odds of a positive outcome by making yourself known to the project by contributing to discussions and submitting code to fix issues labeled `available for someone to work on`. There are usually a few of these open at any given time. 
 
 ## Some invalid JSON text is allowed by the parser. Shouldn't this be fixed?
 
