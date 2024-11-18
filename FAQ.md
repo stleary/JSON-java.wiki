@@ -141,7 +141,7 @@ but in most cases it is recommended to post to StackOverflow.com or a similar fo
 
 ## What version of Java does this project require?
 
-At the present time Java 8 is required, in order to support pre-existing Java users that are still on 8. It was decided that Android users are probably no longer tied to Java 6. The last release to support Java 6 is 20230618.
+At the present time Java 8 is required to run the unit tests and the Maven Repository release. However, the library can be compiled and executed with Java 6. 
 
 ## Complete history of API changes since 2015
 
