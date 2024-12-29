@@ -48,7 +48,7 @@ Anyone can submit pull requests. Please read the rest of this FAQ page for guide
 
 * Bug fixes 
 * Improvements to XML - JSON transformations will be considered on a case-by-case basis.
-* Performance improvements and new features will probably not be accepted - please first open an issue to discuss your ideas. 
+* Performance improvements and new features will probably not be accepted - You can open an issue to discuss your ideas, but the default will be not to accept any more performance improvements. 
 * Does it align with the specs? If not, it will probably not be accepted. 
 * Does it change the behavior of the lib? If so, it will not be accepted, unless it fixes an egregious bug. 
 * Does it compile with Java 6? Code that cannot be compiled with Java6 will not be accepted. 
