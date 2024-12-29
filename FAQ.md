@@ -18,8 +18,6 @@
 
 [What is the goal of this project?](#what-is-the-goal-of-this-project)
 
-[What kind of changes will be accepted for this project?](#what-kind-of-changes-will-be-accepted-for-this-project)
-
 [Some invalid JSON text is allowed by the parser. Shouldn't this be fixed?](#some-invalid-json-text-is-allowed-by-the-parser-shouldnt-this-be-fixed)
 
 [Why doesn't this project have a distributable jar file?](#why-doesnt-this-project-have-a-distributable-jar-file)
@@ -48,9 +46,9 @@ Anyone can submit pull requests. Please read the rest of this FAQ page for guide
 
 ## How do you decide which pull requests to accept?
 
-PRs may be accepted when they fix bugs or add new features while minimizing changes to existing behavior. Anything else is unlikely to be accepted. 
-
-* Does it call out a bug that needs to be fixed? If so, it goes to the top of the list.
+* Bug fixes 
+* Improvements to XML - JSON transformations will be considered on a case-by-case basis.
+* Performance improvements and new features will probably not be accepted - please first open an issue to discuss your ideas. 
 * Does it align with the specs? If not, it will probably not be accepted. 
 * Does it change the behavior of the lib? If so, it will not be accepted, unless it fixes an egregious bug. 
 * Does it compile with Java 6? Code that cannot be compiled with Java6 will not be accepted. 
@@ -108,10 +106,6 @@ The unit tests are included in the project. To execute them, use either of these
 * Avoid any actions that would affect the ability of users to access and use the software
 * Provide some technical documentation and answer questions regarding the project design and use
 * Provide unit tests
-
-## What kind of changes will be accepted for this project?
-
-* Bug fixes and incompatibilities with the specs.
 
 ## What if I want to refactor the code?
 
