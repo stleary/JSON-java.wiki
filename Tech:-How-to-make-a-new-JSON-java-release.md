@@ -112,6 +112,7 @@ Go to this page and follow the instructions. Note that it can take up to an hour
 [https://github.com/stleary/JSON-java/wiki/Tech:-How-to-update-the-JavaDocs](https://github.com/stleary/JSON-java/wiki/Tech:-How-to-update-the-JavaDocs)
 
 **Update the latest release**
+
 Click the Releases link and then click the checkbot to mark this as the latest release - AFTER Maven central is updated.
 
 Reference: https://github.com/BGehrels/JSON-java
