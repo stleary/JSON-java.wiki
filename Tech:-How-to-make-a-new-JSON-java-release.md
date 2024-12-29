@@ -62,12 +62,22 @@ On your local machine, open a bash shell.
   <servers>
     <server>
       <id>ossrh</id>
-      <username>yourSonatypeUsername</username>
-      <password>yourSonatypePassword</password>
+      <username>token-username</username>
+      <password>token-password</password>
     </server>
   </servers>
 </settings>
 ````
+
+Recently, in March 2024, a user token requirement was added to replace the sonatype user/password when publishing releases.
+The token-username and token-password are obtained by this method:
+
+* Login to https://oss.sonatype.org with your usual username and password.
+* Click your name in the upper right > Click Profile > Change the summary pulldown to `User Token`
+* Click `Access User Token`
+* Copy the generated settings.xml block into your settings file.
+* Replace the text `${server}` with `ossrh`
+* Remove the previous oss.sonatype.org username/password <server> block that may already be in settings.
 
 **cd to the JSON-Java local repository**
 
