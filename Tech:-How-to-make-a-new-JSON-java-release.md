@@ -94,6 +94,8 @@ mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"
 
 On a Windows PC you will be prompted for the passphrase again in a popup window. Enter it again.
 
+If successful, you will receive an email from Sonatype with no errors or warnings listed.
+
 **Perform the Maven Release**
 
 Navigate to [https://oss.sonatype.org](https://oss.sonatype.org) and login. To bring up your project, click the Staging Repositories tab to view your repo. Select your project when it appears, it may take a few minutes. Look for The release button will be at top of the page, mid left. It may take a few minutes for it to activate. Just wait and click when you can. If prompted for a description, just enter the release number.
