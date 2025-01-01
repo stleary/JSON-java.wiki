@@ -48,14 +48,14 @@ Anyone can submit pull requests. Please read the rest of this FAQ page for guide
 
 * Bug fixes 
 * Improvements to XML - JSON transformations will be considered on a case-by-case basis.
-* Performance improvements and new features will probably not be accepted - You can open an issue to discuss your ideas, but the default will be not to accept any more performance improvements. 
+* Otherwise, a good heuristic to follow is: "If it's not broken, don't fix it". This includes performance improvements,
+refactoring, formatting, and design updates. Before submitting such PRs, consider opening an issue to discuss your idea.
 * Does it align with the specs? If not, it will probably not be accepted. 
 * Does it change the behavior of the lib? If so, it will not be accepted, unless it fixes an egregious bug. 
 * Does it compile with Java 6? Code that cannot be compiled with Java6 will not be accepted. 
 * Has Douglas Crockford already spoken on this issue? If so, we usually follow his guidance. 
-* PRs whose purpose is to refactor working code to someone's preferred style will generally not be accepted. 
 * PRs that contain numerous unrelated formatting changes will not be accepted. 
-* The utility of new features is determined at the discretion of the approver.
+
 
 ## How are vulnerabilities and exploits handled?
 
