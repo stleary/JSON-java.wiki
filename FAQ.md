@@ -22,6 +22,8 @@
 
 [Why doesn't this project have a distributable jar file?](#why-doesnt-this-project-have-a-distributable-jar-file)
 
+[Why won't you change the license?](#why-wont-you-change-the-license)
+
 [My change fixes a bug. Why won't you accept it?](#my-change-fixes-a-bug-why-wont-you-accept-it)
 
 [I want to add an external lib to the project](#i-want-to-add-an-external-lib-to-the-project)
@@ -118,6 +120,11 @@ Per design, the JSONObject and JSONArray constructors are more forgiving than re
 ## Why doesn't this project have a distributable jar file?
 
 It can be found on maven central. You can download the release version you like from [here](http://repo1.maven.org/maven2/org/json/json/) or [here](https://search.maven.org/#search%7Cga%7C1%7Cg%3Aorg.json%20AND%20a%3Ajson)
+
+## Why won't you change the license?
+
+The current license (PUBLIC DOMAIN) was selected by the library's author. Requests to change the license should be directed to him.
+
 
 ## My change fixes a bug. Why won't you accept it?
 
