@@ -3,7 +3,7 @@ JSON-Java releases are only for the purpose of checkpointing code changes for th
 * Decide on a commit checkpoint. Usually, this will be the latest commit.
 * Decide on a release label. We do not use semantic versioning for several reasons. Historical Maven releases have been by date, and changing the release label format could cause misordering in the Maven repository. The project is in maintenance mode - no design or major API changes are being accepted, so there is no need for major/minor or other release sequences. Instead, we use a simple date format: YYYYMMDD, which is the date of the release.
 
-* Create a pre-release branch and make these changes:
+* Create a pre-release branch e.g. `pre-release-20250517` and make these changes:
 * Update README.md "Click here" tag for the latest release. Note that it won't be accessible until the release is completed. The actual visible release number will be updated then as well (you don't change the tag image, it is remote).
 * Update Release.md with the release number and title.
 * Update the pom.xml with your release version `<version>20201115</version>`
