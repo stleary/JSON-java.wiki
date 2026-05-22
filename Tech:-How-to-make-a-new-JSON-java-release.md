@@ -11,6 +11,7 @@ JSON-Java releases are only for the purpose of checkpointing code changes for th
 * Git add/commit/push branch to GitHub.
 * Make a PR and immediately merge the branch to master. No description, just a 'branchname prep for next release' title
 * On GitHub, navigate to Releases > Draft a new release. Choose a tag > (enter your release number) > Click Create new tag. Under Target, choose the master branch. For the title, use the release number. In the description, include a table in reverse chronological order of links to merged pull requests and 1-line descriptions. The top of the list should contain the latest pull request, and the bottom should contain the first pull request after the last release.
+* Click the Publish Release button
 
 For more information about GitHub releases, see [https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
 
