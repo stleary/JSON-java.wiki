@@ -64,23 +64,35 @@ On your local machine, open a bash shell.
   xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0 http://maven.apache.org/xsd/settings-1.1.0.xsd">
   <servers>
     <server>
-      <id>ossrh</id>
-      <username>token-username</username>
-      <password>token-password</password>
+       <id>central</id>
+       <username>(myUsername)</username>
+       <password>(myPassword)</password>
     </server>
   </servers>
 </settings>
 ````
 
-Recently, in March 2024, a user token requirement was added to replace the sonatype user/password when publishing releases.
-The token-username and token-password are obtained by this method:
+~Recently, in March 2024, a user token requirement was added to replace the sonatype user/password when publishing releases.~
+~The token-username and token-password are obtained by this method:~
+~* Login to https://oss.sonatype.org with your usual username and password.~
+~* Click your name in the upper right > Click Profile > Change the summary pulldown to `User Token`~
+~* Click `Access User Token`~
+~* Copy the generated settings.xml block into~ your settings file.~
+~* Replace the text `${server}` with `ossrh`~
+~* Remove the previous oss.sonatype.org username/password <server> block that may already be in settings.~
 
-* Login to https://oss.sonatype.org with your usual username and password.
-* Click your name in the upper right > Click Profile > Change the summary pulldown to `User Token`
-* Click `Access User Token`
-* Copy the generated settings.xml block into your settings file.
-* Replace the text `${server}` with `ossrh`
-* Remove the previous oss.sonatype.org username/password <server> block that may already be in settings.
+Make sure your pom.xml has this plugin entry:
+````
+<plugin>
+    <groupId>org.sonatype.central</groupId>
+    <artifactId>central-publishing-maven-plugin</artifactId>
+    <version>0.9.0</version>
+    <extensions>true</extensions>
+    <configuration>
+        <publishingServerId>central</publishingServerId>
+    </configuration>
+</plugin>
+````
 
 **cd to the JSON-Java local repository**
 
@@ -91,16 +103,28 @@ Make sure you are using Java 8. On a mac with jenv, execute something like: `jen
 git checkout master
 git pull
 git status # to confirm no local changes
-mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"
+~mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"~
+mvn clean
+mvn deploy
+
 ````
+On a Windows PC you may be prompted for the passphrase again in a popup window. Enter it again.
 
-On a Windows PC you will be prompted for the passphrase again in a popup window. Enter it again.
+The new server is: https://central.sonatype.com
 
-If successful, you will receive an email from Sonatype with no errors or warnings listed.
+After deploying, find your project here:
+https://central.sonatype.com/publishing/deployments
 
-**Perform the Maven Release**
+Click the Publish button for your recently uploaded project.
+Wait until the state goes to Published.
+It still takes forever to update in the maven repo.
 
-Navigate to [https://oss.sonatype.org](https://oss.sonatype.org) and login. To bring up your project, click the Staging Repositories tab to view your repo. Select your project when it appears, it may take a few minutes. Look for The release button will be at top of the page, mid left. It may take a few minutes for it to activate. Just wait and click when you can. If prompted for a description, just enter the release number.
+
+~If successful, you will receive an email from Sonatype with no errors or warnings listed.~
+
+~**Perform the Maven Release**~
+
+~Navigate to [https://oss.sonatype.org](https://oss.sonatype.org) and login. To bring up your project, click the Staging Repositories tab to view your repo. Select your project when it appears, it may take a few minutes. Look for The release button will be at top of the page, mid left. It may take a few minutes for it to activate. Just wait and click when you can. If prompted for a description, just enter the release number.~
 
 **If successful, your project will be deployed to maven central**
 
