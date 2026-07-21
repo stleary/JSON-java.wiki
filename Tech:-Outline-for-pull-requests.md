@@ -1,13 +1,10 @@
 **\*\*What problem does this code solve?\*\***
 
-
-**\*\*Does the code still compile with Java6?\*\***
-
-
 **\*\*Risks\*\***
 
+**\*\*Changes to the Existing Behavior\*\***
 
-**\*\*Changes to the API?\*\***
+**\*\*Changes to the API\*\***
 
 
 **\*\*Will this require a new release?\*\***
@@ -16,10 +13,10 @@
 **\*\*Should the documentation be updated?\*\***
 
 
-**\*\*Does it break the unit tests?\*\***
+**\*\*Unit Tests\*\***
 
 
-**\*\*Was any code refactored in this commit?\*\***
+**\*\*Refactoring\*\***
 
 
 **\*\*Review status\*\***
