@@ -22,12 +22,7 @@ For more information about GitHub releases, see [https://help.github.com/article
 
 We also publish new releases to the Maven repository. The Maven JSON-Java project is hosted by Sonatype and published to the Maven Central repository.
 
-**First One time task to be done by the person responsible for Maven releases**
-* Start here: [https://central.sonatype.org/pages/ossrh-guide.html](https://central.sonatype.org/pages/ossrh-guide.html)
-* Create an account to open a Jira case. This account will be the same one you will use to deploy new releases to Maven Central. 
-* When claiming the org.json namespace, mention the current owner by sonatype username in the JIRA ticket, and send the owner an email with the ticket number. After the previous owner approves, they will handover the project. 
-
-**Second One time task to be done by the person responsible for Maven releases**
+**One time task to be done by the person responsible for Maven releases**
 **Or when starting out with a new laptop**
 
 For an update on recently deprecated key servers, see [https://central.sonatype.org/publish/requirements/gpg/#distributing-your-public-key](https://central.sonatype.org/publish/requirements/gpg/#distributing-your-public-key)
@@ -55,7 +50,7 @@ gpg: sending key (key) to hkp://keyserver.ubuntu.com
 
 ````
 
-**Third One time task to be done by the person responsible for Maven releases**
+**Second One time task to be done by the person responsible for Maven releases**
 **Or when starting out with a new laptop**
 
 On your local machine, open a bash shell. 
@@ -77,15 +72,6 @@ On your local machine, open a bash shell.
 </settings>
 ````
 
-~Recently, in March 2024, a user token requirement was added to replace the sonatype user/password when publishing releases.~
-~The token-username and token-password are obtained by this method:~
-~* Login to https://oss.sonatype.org with your usual username and password.~
-~* Click your name in the upper right > Click Profile > Change the summary pulldown to `User Token`~
-~* Click `Access User Token`~
-~* Copy the generated settings.xml block into~ your settings file.~
-~* Replace the text `${server}` with `ossrh`~
-~* Remove the previous oss.sonatype.org username/password <server> block that may already be in settings.~
-
 Make sure your pom.xml has this plugin entry:
 ````
 <plugin>
@@ -102,38 +88,30 @@ Make sure your pom.xml has this plugin entry:
 **cd to the JSON-Java local repository**
 
 **IMPORTANT**
-Make sure you are using Java 8. On a mac with jenv, execute something like: `jenv global 1.8`
+Make sure you are using Java 8. On a mac pro with jenv, execute something like: `jenv global 1.8`
 
 ````
 git checkout master
 git pull
 git status # to confirm no local changes
-~mvn clean deploy -Dgpg.passphrase="(your gpg passphrase)"~
 mvn clean
 mvn deploy
 
 ````
 On a Windows PC you may be prompted for the passphrase again in a popup window. Enter it again.
 
-The new server is: https://central.sonatype.com
+The server is: https://central.sonatype.com
 
 After deploying, find your project here:
 https://central.sonatype.com/publishing/deployments
 
 Click the Publish button for your recently uploaded project.
 Wait until the state goes to Published.
+Confirm the branch is published here (update with the new release id):
+https://central.sonatype.com/artifact/org.json/json/20260814
+
 It still takes forever to update in the maven repo.
-
-
-~If successful, you will receive an email from Sonatype with no errors or warnings listed.~
-
-~**Perform the Maven Release**~
-
-~Navigate to [https://oss.sonatype.org](https://oss.sonatype.org) and login. To bring up your project, click the Staging Repositories tab to view your repo. Select your project when it appears, it may take a few minutes. Look for The release button will be at top of the page, mid left. It may take a few minutes for it to activate. Just wait and click when you can. If prompted for a description, just enter the release number.~
-
-**If successful, your project will be deployed to maven central**
-
-You may have to wait minutes, hours, or days for the deploy to publish. When it does, you can click the tag in Readme, or the Just the Jar button, to confirm your new release.
+You may have to wait minutes, hours, or days for the deploy to publish. When it does, you can click the release id tag in Readme, or the `Just the Jar` button, to confirm your new release.
 
 Search for group: org.json artifact: json
 
